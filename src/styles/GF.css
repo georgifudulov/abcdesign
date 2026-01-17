@@ -1,0 +1,14 @@
+.GF-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.GF-logo {
+  transition: transform 0.25s ease-in-out;
+}
+
+.GF-link:hover .GF-logo {
+  transform: scale(1.1);
+}

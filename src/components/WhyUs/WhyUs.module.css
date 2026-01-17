@@ -1,0 +1,83 @@
+.section {
+  display: flex;
+  width: 100%;
+  padding: 10rem 5rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.heading {
+  color: #1f2937;
+  font-size: 2.75rem;
+  font-weight: 600;
+}
+
+.desc {
+  color: #475569;
+  font-size: 1rem;
+  text-align: center;
+  padding: 0 16rem;
+  margin-bottom: 4rem;
+}
+
+.allcards {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  row-gap: 4rem;
+  column-gap: 0rem;
+}
+
+.card {
+  width: 46%;
+  position: relative;
+  height: 130px;
+  background: linear-gradient(#2b3444, #1a2233);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  border-radius: 2rem;
+  padding: 3rem 2.5rem 1rem 2.5rem;
+}
+
+.titlebox {
+  position: absolute;
+  left: 0;
+  top: 0%;
+  background-color: #f1f5f9;
+  z-index: 2;
+  min-width: 200px;
+  min-height: 40px;
+  padding: 0 1.25rem 1.5rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  clip-path: shape(
+    from -1% -1%,
+    hline to 100%,
+    vline to 0%,
+    curve to 90% 30% with 95% 0%,
+    curve to 80% 60% with 85% 60%,
+    hline to 10%,
+    curve to 0% 100% with 0% 60%,
+    vline to 0%,
+    close
+  );
+}
+
+.text {
+  color: #d1d5db;
+  line-height: 1.4;
+  text-align: justify;
+  font-size: 0.95rem;
+}
+
+.title {
+  color: #1f2937;
+  font-size: 1.25rem;
+}

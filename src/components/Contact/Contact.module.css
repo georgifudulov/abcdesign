@@ -1,0 +1,62 @@
+.section {
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  justify-content: stretch;
+  padding: 10rem 12rem;
+  gap: 5rem;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.content {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  justify-content: stretch;
+  gap: 8rem;
+}
+
+.container {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2rem;
+  overflow: hidden;
+  position: relative;
+  aspect-ratio: 4 / 3;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.contactform {
+  width: 50%;
+  height: 100%;
+}
+
+.heading {
+  color: #1f2937;
+  font-size: 3.25rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.desc {
+  font-size: 1.1rem;
+  line-height: 1.2;
+  font-weight: 300;
+  color: rgb(78, 78, 78);
+}
