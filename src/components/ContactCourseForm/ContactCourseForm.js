@@ -48,7 +48,7 @@ export default function ContactCourseForm() {
 
     emailjs
       .send(
-        process.env.EMAILJS_SERCICE_ID,
+        process.env.EMAILJS_SERVICE_ID,
         process.env.EMAILJS_COURSE_TEMPLATE_ID,
         allData,
         process.env.EMAILJS_PUBLIC_ID,

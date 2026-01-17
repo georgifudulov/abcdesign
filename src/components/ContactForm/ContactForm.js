@@ -30,7 +30,7 @@ export default function ContactForm() {
 
     emailjs
       .send(
-        process.env.EMAILJS_SERCICE_ID,
+        process.env.EMAILJS_SERVICE_ID,
         process.env.EMAILJS_CONTACT_TEMPLATE_ID,
         formData,
         process.env.EMAILJS_PUBLIC_ID,
