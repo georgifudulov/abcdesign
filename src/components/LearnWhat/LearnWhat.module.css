@@ -9,35 +9,10 @@
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 5rem;
+  grid-template-columns: repeat(4, 1fr);
   padding: 0 6rem;
-}
-
-.card {
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(rgb(43, 52, 68), rgb(26, 34, 51));
-  border-radius: 2rem;
-  padding: 4rem 3.5rem 1.5rem;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-start;
-  position: relative;
-  gap: 2rem;
-}
-
-.list {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: space-between;
-  row-gap: 1.25rem;
-  column-gap: 0;
+  column-gap: 3rem;
+  row-gap: 2.5rem;
 }
 
 .li {
@@ -46,51 +21,20 @@
   flex-wrap: nowrap;
   align-items: center;
   justify-content: flex-start;
-  width: 50%;
   gap: 0.5rem;
-}
-
-.coursegroupbox {
-  z-index: 2;
-  min-width: 200px;
-  min-height: 40px;
-  clip-path: shape(
-    from -1% -1%,
-    hline to 100%,
-    vline to 0%,
-    curve to 90% 30% with 95% 0%,
-    curve to 80% 60% with 85% 60%,
-    hline to 10%,
-    curve to 0% 100% with 0% 60%,
-    vline to 0%,
-    close
-  );
-  background-color: #f1f5f9;
-  justify-content: center;
-  align-items: center;
-  padding: 0 1.25rem 1.5rem 0;
-  display: flex;
-  position: absolute;
-  top: 0%;
-  left: 0;
-}
-
-.coursegroup {
-  color: #1f2937;
-  font-size: 1.25rem;
-}
-
-.coursedesc {
-  color: #c2c5ca;
-  text-align: justify;
-}
-
-.coursename {
-  color: #e5e7eb;
+  width: 100%;
+  background: linear-gradient(#1f2937, #111827);
+  border-radius: 2rem;
+  padding: 0.5rem 1rem;
   font-size: 1.2rem;
-  font-weight: 500;
+  font-weight: 600;
+  box-shadow:
+    0 10px 30px #0000002e,
+    0 2px 8px #0000001f,
+    inset 0 1px 1px #ffffff59;
 }
 
+.name,
 .icon {
   color: #e5e7eb;
 }

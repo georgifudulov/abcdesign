@@ -5,7 +5,7 @@ import { faCircleDot } from "@fortawesome/free-regular-svg-icons";
 export default function LearnHow() {
   return (
     <section className={styles.section}>
-      <h2 className={styles.heading}>Как ще го научите?</h2>
+      <h2 className={styles.heading}>Как преподаваме?</h2>
       <p className={styles.maindesc}>
         Обученията са структурирани така, че да ви преведат през целия процес –
         от основните принципи до прилагането им в реална проектантска среда.

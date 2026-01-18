@@ -11,9 +11,9 @@ export default function Home() {
     <>
       <Hero />
       <Featured />
+      <Info />
       <Stats />
       <Faq />
-      <Info />
       <Contact />
     </>
   );

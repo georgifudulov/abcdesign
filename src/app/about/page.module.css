@@ -9,11 +9,11 @@
 .history {
   display: flex;
   flex-direction: row;
-  flex-wrap: nowrap; /* may chnage later to wrap */
+  flex-wrap: nowrap;
   gap: 3rem;
   align-items: stretch;
   justify-content: stretch;
-  padding: 1rem 0 4rem 0;
+  padding: 0 0 4rem 0;
 }
 
 .image {
@@ -69,7 +69,7 @@
   font-size: 1.1rem;
   font-weight: 300;
   color: #1f2937;
-  padding-left: 0.25rem;
+  /* padding-left: 0.25rem; */
 }
 
 .point {

@@ -3,7 +3,7 @@ import styles from "./WhyUs.module.css";
 export default function WhyUs() {
   return (
     <section className={styles.section}>
-      <h2 className={styles.heading}>Защо Ние?</h2>
+      <h2 className={styles.heading}>Защо ние?</h2>
       <p className={styles.desc}>
         АВС – Дизайн ЕООД е проектантско бюро с дългогодишен опит в
         проектирането на индивидуални и многофамилни жилищни сгради, както и

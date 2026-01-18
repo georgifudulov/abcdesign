@@ -6,7 +6,7 @@ export default function Contact() {
   return (
     <section id="contact" className={styles.section}>
       <div className={styles.header}>
-        <h4 className={styles.heading}>Започнете вашия проект сега</h4>
+        <h4 className={styles.heading}>Започнете сега</h4>
         <p className={styles.desc}>
           Свържете се с нас и ще отговорим до 24 часа!
         </p>
