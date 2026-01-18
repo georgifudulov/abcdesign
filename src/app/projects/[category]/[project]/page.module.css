@@ -5,6 +5,14 @@
   padding: 6rem 0 5rem;
 }
 
+.heading {
+  color: #1f2937;
+  font-size: 2.75rem;
+  font-weight: 600;
+  text-align: center;
+  width: 100%;
+}
+
 .stats {
   width: 100vw;
   padding: 3rem 12rem;

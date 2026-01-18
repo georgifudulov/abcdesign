@@ -29,6 +29,7 @@ export default function ProjectPage({ params }) {
       <section className={styles.slider}>
         <Slider images={currentProject.photos} />
       </section>
+      <h1 className={styles.heading}>{currentProject.title}</h1>
       <section className={styles.stats}>
         <span className={styles.attr}>РЗП: {currentProject.area}</span>
         <span className={styles.attr}>Година: {currentProject.year}</span>
@@ -41,7 +42,6 @@ export default function ProjectPage({ params }) {
           </p>
         ))}
       </section>
-
       {/* {currentProject.schema && <Schema schemas={currentProject.schemas} />}
       {currentProject.gallery && <Gallery photos={currentProject.photos} />} */}
       <Featured />
