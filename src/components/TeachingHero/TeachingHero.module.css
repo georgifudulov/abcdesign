@@ -44,8 +44,6 @@
 }
 
 .chat {
-  -webkit-backdrop-filter: blur(14px) saturate(160%);
-  backdrop-filter: blur(14px) saturate(160%);
   background-color: #ffffff2d;
   border: 1px solid #999;
   border-radius: 1rem;

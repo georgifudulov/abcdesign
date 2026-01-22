@@ -4,8 +4,9 @@ import { React } from "next/dist/server/route-modules/app-page/vendored/rsc/entr
 import styles from "./page.module.css";
 import Featured from "@/components/Featured/Featured";
 import Contact from "@/components/Contact/Contact";
-import Image from "next/image";
 import Slider from "@/components/Slider/Slider";
+import MainButton from "@/components/MainButton/MainButton";
+import { text } from "@fortawesome/fontawesome-svg-core";
 
 export default function ProjectPage({ params }) {
   const { category, project } = React.use(params);
@@ -36,11 +37,18 @@ export default function ProjectPage({ params }) {
         <span className={styles.attr}>Локация: {currentProject.address}</span>
       </section>
       <section className={styles.details}>
-        {currentProject.description.map((el, i) => (
-          <p key={i} className={styles.desc}>
-            {el}
-          </p>
-        ))}
+        <p className={styles.desc}>{currentProject.description}</p>
+        <p className={styles.desc}>ЗП: {currentProject.area2}</p>
+        <p className={styles.desc}>Локация: {currentProject.address}</p>
+        {currentProject.contractor && (
+          <p className={styles.desc}>Възложител: {currentProject.contractor}</p>
+        )}
+        <MainButton
+          href={`/projects/${currentCategory.slug}`}
+          text={`Всички ${currentCategory.title}`}
+          showArrow={true}
+          asLink={true}
+        />
       </section>
       {/* {currentProject.schema && <Schema schemas={currentProject.schemas} />}
       {currentProject.gallery && <Gallery photos={currentProject.photos} />} */}

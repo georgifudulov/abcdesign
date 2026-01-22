@@ -16,11 +16,11 @@
 }
 
 .chat {
-  height: 55%;
+  height: 750px;
   position: absolute;
   bottom: 10%;
   right: 5%;
-  min-width: 480px;
+  width: 580px;
   background-color: #ffffff2d;
   -webkit-backdrop-filter: blur(14px) saturate(160%);
   backdrop-filter: blur(14px) saturate(160%);
