@@ -2,7 +2,6 @@ import styles from "./Hero.module.css";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowDown } from "@fortawesome/free-solid-svg-icons";
 import Facepile from "../Facepile/Facepile";
-import Chat from "../Chat/Chat";
 
 export default function Hero() {
   return (
@@ -22,9 +21,6 @@ export default function Hero() {
         <div className={styles.icon}>
           <FontAwesomeIcon icon={faArrowDown} />
         </div>
-      </div>
-      <div id="chat" className={styles.chat}>
-        <Chat />
       </div>
     </section>
   );

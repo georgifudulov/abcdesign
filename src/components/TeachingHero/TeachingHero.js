@@ -1,6 +1,5 @@
 import styles from "./TeachingHero.module.css";
 import Image from "next/image";
-import Chat from "../Chat/Chat";
 
 export default function TeachingHero() {
   return (
@@ -20,11 +19,11 @@ export default function TeachingHero() {
           />
         </div>
       </div>
-      <div className={styles.right}>
+      {/* <div className={styles.right}>
         <div className={styles.chat}>
-          {/* <Chat /> */}
+          <Chat />
         </div>
-      </div>
+      </div> */}
     </section>
   );
 }

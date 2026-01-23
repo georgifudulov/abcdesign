@@ -1,12 +1,12 @@
 "use client";
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 import styles from "./Chat.module.css";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faPaperPlane } from "@fortawesome/free-solid-svg-icons";
 
 export default function Chat() {
   const [prompt, setPrompt] = useState("");
-  const [messages, setMessages] = useState([]);
+  const [messages, setMessages] = useState([]); // This stores { role, text }
   const [loading, setLoading] = useState(false);
 
   const inlineCss = {
@@ -17,8 +17,7 @@ export default function Chat() {
       borderTopRightRadius: "4px",
       border: "1px solid rgba(255,255,255,0.06)",
     },
-
-    bot: {
+    model: {
       background: "rgba(255, 255, 255, 0.9)",
       color: "#111827",
       alignSelf: "flex-start",
@@ -27,11 +26,64 @@ export default function Chat() {
     },
   };
 
+  useEffect(() => {
+    if (messages.length === 0) {
+      sendInitialGreeting();
+    }
+  }, []);
+
+  const sendInitialGreeting = async () => {
+    setLoading(true);
+    try {
+      const response = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          message:
+            "Здравей! Представи се накратко и ме попитай какъв проект планирам.",
+          history: [],
+        }),
+      });
+
+      const data = await response.json();
+      setMessages([{ role: "model", text: data.text }]);
+    } catch (error) {
+      console.error("Initial greet error:", error);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const scrollRef = useRef(null);
+
+  useEffect(() => {
+    if (scrollRef.current) {
+      scrollRef.current.scrollTop = scrollRef.current.scrollHeight;
+    }
+  }, [messages]);
+
   const handleSubmit = async (e) => {
     e.preventDefault();
-    if (!prompt.trim()) return;
+    const currentPrompt = prompt.trim(); // Capture prompt immediately
+    if (!currentPrompt || loading) return;
 
-    const userMessage = { text: prompt, sender: "user" };
+    // 1. Prepare the messages for the UI
+    const userMessage = { role: "user", text: currentPrompt };
+
+    // 2. Format history BEFORE updating state
+    // We send the current 'messages' array as history because
+    // the backend's .sendMessage(message) will append the new message itself.
+    // const historyForAPI = messages.map((msg) => ({
+    //   role: msg.role,
+    //   parts: [{ text: msg.text }],
+    // }));
+
+    const historyForAPI = messages.slice(-4).map((msg) => ({
+      role: msg.role,
+      parts: [{ text: msg.text }],
+    }));
+
+    // 3. Update UI and clear input
     setMessages((prev) => [...prev, userMessage]);
     setPrompt("");
     setLoading(true);
@@ -39,38 +91,49 @@ export default function Chat() {
     try {
       const response = await fetch("/api/chat", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({ prompt: prompt }),
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          message: currentPrompt, // The new message
+          history: historyForAPI, // Everything that happened before
+        }),
       });
 
-      if (!response.ok) {
-        throw new Error("Network response was not OK");
-      }
+      if (!response.ok) throw new Error("Network response was not OK");
 
       const data = await response.json();
-      const botMessage = { text: data.text, sender: "bot" };
+
+      // 4. Use functional update to ensure we don't overwrite
+      // messages if the user somehow sent another one.
+      const botMessage = { role: "model", text: data.text };
       setMessages((prev) => [...prev, botMessage]);
     } catch (error) {
       console.error("Fetch error:", error);
       setMessages((prev) => [
         ...prev,
-        { text: "Sorry, something went wrong", sender: "bot" },
+        {
+          role: "model",
+          text: "Съжалявам, възникна грешка. Моля опитайте отново.",
+        },
       ]);
     } finally {
       setLoading(false);
     }
   };
+
   return (
     <section className={styles.chat}>
-      <div className={styles.inbox}>
-        <h2 className={styles.heading}>Имате въпроси?</h2>
+      <div className={styles.heading}>
+        <h2 className={styles.title}>Имате Въпроси?</h2>
+        <p className={styles.topdesc}>
+          Попитайте Андреа - Вашият личен архитектурен консултант
+        </p>
+      </div>
+      <div className={styles.inbox} ref={scrollRef}>
         {messages.map((msg, index) => (
           <span
             key={index}
             className={styles.message}
-            style={msg.sender == "bot" ? inlineCss.bot : inlineCss.user}
+            style={msg.role === "model" ? inlineCss.model : inlineCss.user}
           >
             {msg.text}
           </span>
@@ -91,6 +154,7 @@ export default function Chat() {
           disabled={loading}
           className={styles.input}
           required={true}
+          placeholder="Напишете вашето съобщение..."
         />
         <button type="submit" disabled={loading} className={styles.submit}>
           <FontAwesomeIcon icon={faPaperPlane} />

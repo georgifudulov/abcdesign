@@ -1,5 +1,4 @@
-import Link from "next/link";
-import "@/styles/notFound.css"
+import "@/styles/notFound.css";
 import MainButton from "@/components/MainButton/MainButton";
 
 export default function NotFound() {
@@ -9,7 +8,12 @@ export default function NotFound() {
         <img src="/images/not_found.png" alt="Not found image" />
       </div>
       <p>Страницата не е намерена</p>
-      <MainButton href="/" text="Върни се в Началото" showArrow={true} asLink={true} />
+      <MainButton
+        href="/"
+        text="Върни се в Началото"
+        showArrow={true}
+        asLink={true}
+      />
     </section>
   );
 }

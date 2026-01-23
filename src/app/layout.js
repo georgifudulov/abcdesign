@@ -1,11 +1,12 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import "./globals.css"
-import "./reset.css"
-import '@fortawesome/fontawesome-svg-core/styles.css'
-import { config } from '@fortawesome/fontawesome-svg-core'
+import "./globals.css";
+import "./reset.css";
+import "@fortawesome/fontawesome-svg-core/styles.css";
+import { config } from "@fortawesome/fontawesome-svg-core";
+import FloatingChat from "@/components/FloatingChat/FloatingChat";
 
-config.autoAddCss = false
+config.autoAddCss = false;
 
 export default function RootLayout({ children }) {
   return (
@@ -25,6 +26,7 @@ export default function RootLayout({ children }) {
       <body>
         <Header />
         <main>{children}</main>
+        <FloatingChat />
         <Footer />
       </body>
     </html>

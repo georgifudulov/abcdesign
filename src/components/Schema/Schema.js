@@ -1,7 +1,6 @@
 "use client"
 
 import styles from "./Schema.module.css";
-import Image from "next/image";
 import { PhotoProvider, PhotoView } from "react-photo-view";
 import "react-photo-view/dist/react-photo-view.css";
 
