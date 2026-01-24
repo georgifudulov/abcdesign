@@ -7,6 +7,7 @@ import Contact from "@/components/Contact/Contact";
 import Slider from "@/components/Slider/Slider";
 import MainButton from "@/components/MainButton/MainButton";
 import { text } from "@fortawesome/fontawesome-svg-core";
+import ProjectsMap from "@/components/ProjectsMap/ProjectsMap";
 
 export default function ProjectPage({ params }) {
   const { category, project } = React.use(params);
@@ -53,6 +54,7 @@ export default function ProjectPage({ params }) {
       {/* {currentProject.schema && <Schema schemas={currentProject.schemas} />}
       {currentProject.gallery && <Gallery photos={currentProject.photos} />} */}
       <Featured />
+      <ProjectsMap />
       <Contact />
     </article>
   );

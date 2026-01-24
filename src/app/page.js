@@ -5,6 +5,7 @@ import Stats from "@/components/Stats/Stats";
 import Faq from "@/components/Faq/Faq";
 import Info from "@/components/Info/Info";
 import Contact from "@/components/Contact/Contact";
+import ProjectsMap from "@/components/ProjectsMap/ProjectsMap";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <Info />
       <Stats />
       <Faq />
+      <ProjectsMap />
       <Contact />
     </>
   );

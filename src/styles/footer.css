@@ -134,7 +134,8 @@ footer a {
   gap: 0.5rem;
 }
 
-.topmiddle > ul a, .topright a {
+.topmiddle > ul a,
+.topright a {
   font-size: 1.1rem;
   font-weight: 300;
 }
@@ -143,7 +144,9 @@ footer a {
 .topright a {
   text-decoration: none;
   text-shadow: none;
-  transition: border-bottom 200ms ease, text-shadow 200ms ease;
+  transition:
+    border-bottom 200ms ease,
+    text-shadow 200ms ease;
   position: relative;
 }
 

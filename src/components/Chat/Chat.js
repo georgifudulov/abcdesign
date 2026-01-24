@@ -49,6 +49,13 @@ export default function Chat() {
       setMessages([{ role: "model", text: data.text }]);
     } catch (error) {
       console.error("Initial greet error:", error);
+      setMessages((prev) => [
+        ...prev,
+        {
+          role: "model",
+          text: "Съжалявам, възникна грешка. Моля опитайте отново.",
+        },
+      ]);
     } finally {
       setLoading(false);
     }
