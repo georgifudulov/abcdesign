@@ -32,15 +32,20 @@ export default function ProjectPage({ params }) {
         <Slider images={currentProject.photos} />
       </section>
       <h1 className={styles.heading}>{currentProject.title}</h1>
-      <section className={styles.stats}>
-        <span className={styles.attr}>РЗП: {currentProject.area}</span>
-        <span className={styles.attr}>Година: {currentProject.year}</span>
-        <span className={styles.attr}>Локация: {currentProject.address}</span>
-      </section>
       <section className={styles.details}>
         <p className={styles.desc}>{currentProject.description}</p>
-        <p className={styles.desc}>ЗП: {currentProject.area2}</p>
-        <p className={styles.desc}>Локация: {currentProject.address}</p>
+        {currentProject.address && (
+          <p className={styles.desc}>Локация: {currentProject.address}</p>
+        )}
+        {currentProject.year && (
+          <p className={styles.desc}>Времетраене: {currentProject.year}</p>
+        )}
+        {currentProject.area2 && (
+          <p className={styles.desc}>ЗП: {currentProject.area2}</p>
+        )}
+        {currentProject.area && (
+          <p className={styles.desc}>РЗП: {currentProject.area}</p>
+        )}
         {currentProject.contractor && (
           <p className={styles.desc}>Възложител: {currentProject.contractor}</p>
         )}
@@ -51,8 +56,6 @@ export default function ProjectPage({ params }) {
           asLink={true}
         />
       </section>
-      {/* {currentProject.schema && <Schema schemas={currentProject.schemas} />}
-      {currentProject.gallery && <Gallery photos={currentProject.photos} />} */}
       <Featured />
       <ProjectsMap />
       <Contact />

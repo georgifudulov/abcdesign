@@ -6,7 +6,7 @@ import { faComments, faTimes } from "@fortawesome/free-solid-svg-icons";
 import styles from "./FloatingChat.module.css";
 
 export default function FloatingChat() {
-  const [isOpen, setIsOpen] = useState(true);
+  const [isOpen, setIsOpen] = useState(false);
 
   return (
     <div className={styles.container}>
@@ -20,7 +20,7 @@ export default function FloatingChat() {
         >
           <FontAwesomeIcon icon={faTimes} />
         </button>
-        <Chat />
+        <Chat isOpen={isOpen} />
       </div>
       <button className={styles.button} onClick={() => setIsOpen(!isOpen)}>
         <FontAwesomeIcon

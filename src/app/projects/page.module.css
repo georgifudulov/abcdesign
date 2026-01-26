@@ -1,11 +1,11 @@
 .wrapper {
   display: flex;
-  padding: 10rem 10rem 6rem;
+  padding: 7rem 10rem 6rem;
   margin-bottom: 6rem;
   width: 100vw;
   flex-direction: column;
   align-items: center;
-  gap: 4rem;
+  gap: 2.5rem;
 }
 
 .header {
@@ -20,7 +20,7 @@
 
 .heading {
   color: #1f2937;
-  font-size: 2.75rem;
+  font-size: 2.5rem;
   font-weight: 600;
 }
 

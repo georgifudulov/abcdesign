@@ -47,11 +47,11 @@ export default function CategoryPage({ params }) {
                 <h2 className={styles.title}>{data.title}</h2>
                 <div className={styles.attr}>
                   <FontAwesomeIcon icon={faLocationDot} />
-                  <p className={styles.location}>{data.address}</p>
+                  <p className={styles.attrtext}>{data.address}</p>
                 </div>
                 <div className={styles.attr}>
                   <FontAwesomeIcon icon={faCalendarDays} />
-                  <p className={styles.type}>{data.year}</p>
+                  <p className={styles.attrtext}>{data.year}</p>
                 </div>
                 <div className={styles.attr}>
                   {/* <FontAwesomeIcon icon={faRulerCombined} /> */}
@@ -77,7 +77,7 @@ export default function CategoryPage({ params }) {
                       <path d="M257.9 19.29 86.88 115.84l173 103.36L428.5 116.54 257.9 19.29z" />
                     </g>
                   </svg>
-                  <p className={styles.area}>{data.area}</p>
+                  <p className={styles.attrtext}>{data.area}</p>
                 </div>
               </div>
               <div className={styles.projecticon}>

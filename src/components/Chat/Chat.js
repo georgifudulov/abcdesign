@@ -4,7 +4,7 @@ import styles from "./Chat.module.css";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faPaperPlane } from "@fortawesome/free-solid-svg-icons";
 
-export default function Chat() {
+export default function Chat({ isOpen }) {
   const [prompt, setPrompt] = useState("");
   const [messages, setMessages] = useState([]); // This stores { role, text }
   const [loading, setLoading] = useState(false);
@@ -27,10 +27,10 @@ export default function Chat() {
   };
 
   useEffect(() => {
-    if (messages.length === 0) {
+    if (isOpen && messages.length === 0) {
       sendInitialGreeting();
     }
-  }, []);
+  }, [isOpen]);
 
   const sendInitialGreeting = async () => {
     setLoading(true);
@@ -130,9 +130,9 @@ export default function Chat() {
   return (
     <section className={styles.chat}>
       <div className={styles.heading}>
-        <h2 className={styles.title}>Имате Въпроси?</h2>
+        <h2 className={styles.title}>Имате въпроси?</h2>
         <p className={styles.topdesc}>
-          Попитайте Андреа - Вашият личен архитектурен консултант
+          Попитайте нашия виртуален архитектурен консултант
         </p>
       </div>
       <div className={styles.inbox} ref={scrollRef}>
