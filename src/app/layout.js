@@ -26,7 +26,7 @@ export default function RootLayout({ children }) {
       <body>
         <Header />
         <main>{children}</main>
-        <FloatingChat />
+        {/* <FloatingChat /> */}
         <Footer />
       </body>
     </html>

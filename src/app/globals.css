@@ -1,6 +1,6 @@
 body {
   font-family: "Rubik", sans-serif;
-  overflow-x: hidden;
+  overflow-x: hidden !important;
   /* scroll-behavior: smooth; */
   background-color: #f1f5f9;
 }

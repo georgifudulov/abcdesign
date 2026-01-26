@@ -57,7 +57,7 @@ export default function ProjectPage({ params }) {
         />
       </section>
       <Featured />
-      <ProjectsMap />
+      {/* <ProjectsMap /> */}
       <Contact />
     </article>
   );

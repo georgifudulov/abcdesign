@@ -15,7 +15,7 @@ export default function Home() {
       <Info />
       <Stats />
       <Faq />
-      <ProjectsMap />
+      {/* <ProjectsMap /> */}
       <Contact />
     </>
   );

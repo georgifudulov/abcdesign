@@ -173,3 +173,74 @@ footer a {
 .topright a:hover {
   text-shadow: 0 0 15px #e5e7eb;
 }
+
+@media (max-width: 1800px) {
+  .topfooter {
+    gap: 0;
+  }
+
+  footer {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 1500px) {
+  footer {
+    gap: 3rem;
+    padding: 4rem 4rem 2rem;
+  }
+
+  .topfooter {
+    flex-direction: column;
+  }
+
+  .topmiddle,
+  .topright {
+    gap: 1.5rem;
+    padding-left: 0;
+  }
+
+  .topleft,
+  .topmiddle,
+  .topright {
+    justify-content: center;
+    align-items: center;
+  }
+
+  .topfooter {
+    gap: 2rem;
+  }
+
+  .topmiddle > ul {
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .contacts {
+    align-items: center;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 800px) {
+  footer {
+    border-top-left-radius: 6rem;
+    border-top-right-radius: 6rem;
+  }
+
+  .footerdescription {
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  #footerlogo {
+    height: 80px;
+  }
+
+  footer {
+    border-top-left-radius: 4rem;
+    border-top-right-radius: 4rem;
+    padding: 2rem 2rem 1rem;
+  }
+}
