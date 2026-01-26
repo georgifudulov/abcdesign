@@ -229,10 +229,14 @@ button {
 @media (max-width: 1200px) {
   nav.desktop-nav {
     display: none;
+    width: 0;
+    height: 0;
   }
 
   .contact-btn {
     display: none;
+    width: 0;
+    height: 0;
   }
 
   .mobile-open-btn {
@@ -248,6 +252,8 @@ button {
 
   header.desktop-header {
     display: none;
+    width: 0;
+    height: 0;
   }
 
   header.mobile-header {
