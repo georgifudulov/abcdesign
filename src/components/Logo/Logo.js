@@ -1,9 +1,9 @@
 import Link from "next/link";
 import styles from "./Logo.module.css";
 
-export default function Logo({ id = "default" }) {
+export default function Logo({ id = "default", onClick }) {
   return (
-    <Link href="/" className={styles.logo} id={id}>
+    <Link href="/" className={styles.logo} id={id} onClick={onClick}>
       <img src="/images/logo_blank.png" className={styles.image} />
     </Link>
   );

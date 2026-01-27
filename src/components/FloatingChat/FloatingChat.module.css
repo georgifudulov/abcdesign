@@ -36,6 +36,7 @@
   width: 60px;
   height: 60px;
   border-radius: 50%;
+  z-index: 1000;
 }
 
 .closebutton {
@@ -85,4 +86,108 @@
     inset 0 1px 1px #ffffff59;
   margin-right: 60px;
   position: relative;
+  z-index: 1000;
+}
+
+.backdrop {
+  display: none;
+}
+
+@media (max-height: 1000px) {
+  .window {
+    height: 630px;
+  }
+}
+
+@media (max-height: 800px) {
+  .window {
+    height: 560px;
+  }
+
+  .container {
+    gap: 8px;
+  }
+}
+
+@media (max-height: 700px) {
+  .window {
+    height: 480px;
+  }
+}
+
+@media (max-width: 1400px) {
+  .window {
+    width: 400px;
+  }
+
+  .container {
+    right: 14px;
+    bottom: 14px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .button {
+    width: 50px;
+    height: 50px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .window {
+    margin-right: 16px;
+  }
+}
+
+@media (max-width: 750px) {
+  .container {
+    bottom: 14px;
+    right: 0;
+    padding: 0 14px;
+    height: auto;
+    justify-content: flex-end;
+  }
+
+  .window {
+    margin-right: 0;
+    width: 80%;
+    height: 80vh;
+    align-self: center;
+  }
+
+  .backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 998;
+  }
+}
+
+@media (max-width: 600px) {
+  .window {
+    width: 95%;
+  }
+
+  .closebutton {
+    right: 4px;
+    top: 4px;
+    width: 32px;
+    height: 32px;
+    font-size: 0.9rem;
+    padding: 0;
+  }
+}
+
+@media (max-width: 400px) {
+  .container {
+    padding: 0 8px;
+    bottom: 8px;
+    height: auto;
+  }
+
+  .window {
+    width: 100%;
+  }
 }
