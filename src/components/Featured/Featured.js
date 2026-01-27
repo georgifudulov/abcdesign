@@ -3,13 +3,19 @@ import featured from "@/data/featured";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowUp } from "@fortawesome/free-solid-svg-icons";
 import MainButton from "../MainButton/MainButton";
+import Image from "next/image";
 
 export default function Featured() {
   return (
     <section id="featured" className={styles.section}>
       <div className={styles.head}>
         <h2 className={styles.heading}>Скорошни Проекти</h2>
-        <MainButton href="/projects" showArrow={true} text="Всички Проекти" asLink={true}/>
+        <MainButton
+          href="/projects"
+          showArrow={true}
+          text="Всички Проекти"
+          asLink={true}
+        />
       </div>
       <div className={styles.cards}>
         {featured.map((project) => (
@@ -20,11 +26,12 @@ export default function Featured() {
             href={`/projects/${project.slug}`}
           >
             {/* <img src={project.img}/> */}
-            <img
+            <Image
               src="/images/content.png"
               draggable={false}
               alt={project.title}
               className={styles.image}
+              fill
             />
             <div className={styles.projecticon}>
               <FontAwesomeIcon icon={faArrowUp} />

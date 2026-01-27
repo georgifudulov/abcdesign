@@ -98,7 +98,8 @@
   justify-content: center;
 }
 
-.statusmessage, .info{
+.statusmessage,
+.info {
   font-size: 1rem;
   padding: 0.75rem 1rem;
   border-radius: 2rem;
@@ -109,20 +110,67 @@
   background: linear-gradient(rgba(31, 41, 55, 0.21), rgba(17, 24, 39, 0.48));
   border: 1px solid rgb(250, 250, 250);
   font-weight: 500;
-  box-shadow: rgba(0, 0, 0, 0.18) 0px 10px 30px, rgba(0, 0, 0, 0.12) 0px 2px 8px,
+  box-shadow:
+    rgba(0, 0, 0, 0.18) 0px 10px 30px,
+    rgba(0, 0, 0, 0.12) 0px 2px 8px,
     rgba(255, 255, 255, 0.35) 0px 1px 1px inset;
 }
 
 .success {
   border-color: rgba(34, 197, 94, 0.9);
   background: linear-gradient(rgba(34, 197, 94, 0.18), rgba(22, 163, 74, 0.35));
-  box-shadow: rgba(34, 197, 94, 0.35) 0px 10px 30px,
-    rgba(0, 0, 0, 0.12) 0px 2px 8px, rgba(255, 255, 255, 0.35) 0px 1px 1px inset;
+  box-shadow:
+    rgba(34, 197, 94, 0.35) 0px 10px 30px,
+    rgba(0, 0, 0, 0.12) 0px 2px 8px,
+    rgba(255, 255, 255, 0.35) 0px 1px 1px inset;
 }
 
 .error {
   border-color: rgba(239, 68, 68, 0.9);
   background: linear-gradient(rgba(239, 68, 68, 0.18), rgba(185, 28, 28, 0.4));
-  box-shadow: rgba(239, 68, 68, 0.35) 0px 10px 30px,
-    rgba(0, 0, 0, 0.12) 0px 2px 8px, rgba(255, 255, 255, 0.35) 0px 1px 1px inset;
+  box-shadow:
+    rgba(239, 68, 68, 0.35) 0px 10px 30px,
+    rgba(0, 0, 0, 0.12) 0px 2px 8px,
+    rgba(255, 255, 255, 0.35) 0px 1px 1px inset;
+}
+
+@media (max-width: 800px) {
+  .form {
+    gap: 1rem;
+  }
+
+  .inputgrouprow {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 650px) {
+  .label {
+    font-size: 0.85rem;
+  }
+
+  .form {
+    padding: 0 0.5rem;
+  }
+}
+
+@media (max-width: 450px) {
+  .input::placeholder,
+  .input::-webkit-input-placeholder,
+  .input::-moz-placeholder,
+  .input:-ms-input-placeholder {
+    font-size: 0.85rem;
+  }
+
+  .textarea::placeholder,
+  .textarea::-webkit-input-placeholder,
+  .textarea::-moz-placeholder,
+  .textarea:-ms-input-placeholder {
+    font-size: 0.85rem;
+  }
+
+  .textarea, .input {
+    font-size: 0.95rem;
+  }
 }

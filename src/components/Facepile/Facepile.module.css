@@ -46,3 +46,15 @@
 .imagecont:nth-child(4) {
   z-index: 1;
 }
+
+@media (max-width: 1600px) {
+  .container {
+    width: 120px;
+    height: 40px;
+  }
+
+  .imagecont {
+    width: 40px;
+    height: 40px;
+  }
+}

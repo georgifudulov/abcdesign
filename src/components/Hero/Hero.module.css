@@ -11,25 +11,8 @@
   justify-content: center;
   gap: 4rem;
   width: 100vw;
-  height: 100vh;
+  height: 100dvh;
   padding: 0 40% 2rem 7rem;
-}
-
-.chat {
-  height: 750px;
-  position: absolute;
-  bottom: 10%;
-  right: 5%;
-  width: 580px;
-  background-color: #ffffff2d;
-  -webkit-backdrop-filter: blur(14px) saturate(160%);
-  backdrop-filter: blur(14px) saturate(160%);
-  border-radius: 1rem;
-  border: 1px solid #999999;
-  box-shadow:
-    0 10px 30px rgba(0, 0, 0, 0.18),
-    0 2px 8px rgba(0, 0, 0, 0.12),
-    inset 0 1px 1px rgba(255, 255, 255, 0.35);
 }
 
 .heading {
@@ -104,5 +87,60 @@
   }
   100% {
     top: 0%;
+  }
+}
+
+@media (max-width: 1600px) {
+  .heading {
+    font-size: 2.5rem;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+
+  .joined {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 1300px) {
+  .hero {
+    padding: 0 2rem 3rem 2rem;
+  }
+
+  .scroll {
+    width: 40px;
+    height: 100px;
+  }
+
+  .icon {
+    padding: 12px;
+    width: 100%;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 800px) {
+  .heading {
+    font-size: 2rem;
+  }
+
+  .hero {
+    gap: 2rem;
+  }
+
+  .description {
+    font-size: 0.95rem;
+  }
+
+  .joined {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .hero {
+    padding: 0 1.25rem 2rem 1.25rem;
   }
 }

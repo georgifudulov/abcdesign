@@ -216,6 +216,20 @@
   }
 }
 
+@media (max-width: 500px) {
+  .input::placeholder {
+    font-size: 0.9rem;
+  }
+
+  .message {
+    line-height: 1.4;
+  }
+
+  .input {
+    font-size: 0.95rem;
+  }
+}
+
 @media (max-width: 400px) {
   .topdesc {
     font-size: 0.85rem;
@@ -228,5 +242,9 @@
 
   .title {
     font-size: 1.1rem;
+  }
+
+  .inbox {
+    gap: 0.5rem;
   }
 }

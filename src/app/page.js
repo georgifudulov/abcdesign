@@ -14,8 +14,8 @@ export default function Home() {
       <Featured />
       <Info />
       <Stats />
-      <Faq />
-      {/* <ProjectsMap /> */}
+      {/* <Faq /> */}
+      <ProjectsMap />
       <Contact />
     </>
   );
