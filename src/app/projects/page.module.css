@@ -52,6 +52,9 @@
   position: relative;
   width: fit-content;
   overflow: hidden;
+  width: 500px;
+  height: 375px;
+  display: inline-block;
 }
 
 .card::after {
@@ -134,7 +137,6 @@
 }
 
 @media (max-width: 1500px) {
-
   .wrapper {
     padding: 7rem 3.5rem 6rem;
   }
@@ -149,7 +151,8 @@
     font-size: 2.25rem;
   }
 
-  .li {
+  .li,
+  .card {
     width: 400px;
     height: 340px;
   }
@@ -164,7 +167,8 @@
     font-size: 2rem;
   }
 
-  .li {
+  .li,
+  .card {
     width: 370px;
     height: 310px;
   }
@@ -196,21 +200,24 @@
 }
 
 @media (max-width: 450px) {
-  .li {
+  .li,
+  .card {
     width: 340px;
     height: 260px;
   }
 }
 
 @media (max-width: 385px) {
-  .li {
+  .li,
+  .card {
     width: 310px;
     height: 220px;
   }
 }
 
 @media (max-width: 360px) {
-  .li {
+  .li,
+  .card {
     width: 290px;
     height: 190px;
   }
