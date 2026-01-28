@@ -18,7 +18,7 @@ export default function Slider({ images }) {
       {images.map((src, index) => (
         <SwiperSlide key={index}>
           <div className="slide-inner">
-            <img src={src} alt={`Project image ${index + 1}`} />
+            <img src={src} alt={`project image ${index + 1}`} />
           </div>
         </SwiperSlide>
       ))}

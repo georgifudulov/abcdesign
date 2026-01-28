@@ -6,8 +6,8 @@ import Featured from "@/components/Featured/Featured";
 import Contact from "@/components/Contact/Contact";
 import Slider from "@/components/Slider/Slider";
 import MainButton from "@/components/MainButton/MainButton";
-import { text } from "@fortawesome/fontawesome-svg-core";
 import ProjectsMap from "@/components/ProjectsMap/ProjectsMap";
+import ImagePreview from "@/components/ImagePreview/ImagePreview";
 
 export default function ProjectPage({ params }) {
   const { category, project } = React.use(params);
@@ -29,7 +29,8 @@ export default function ProjectPage({ params }) {
   return (
     <article className={styles.article}>
       <section className={styles.slider}>
-        <Slider images={currentProject.photos} />
+        {/* <Slider images={currentProject.photos} /> */}
+        <ImagePreview images={currentProject.photos} />
       </section>
       <h1 className={styles.heading}>{currentProject.title}</h1>
       <section className={styles.details}>

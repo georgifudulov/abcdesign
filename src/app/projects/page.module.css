@@ -141,11 +141,25 @@
   .heading {
     font-size: 2.25rem;
   }
+
+  .image {
+    width: 400px;
+    height: 340px;
+  }
+
+  .list {
+    gap: 3rem;
+  }
 }
 
 @media (max-width: 1000px) {
   .heading {
     font-size: 2rem;
+  }
+
+  .image {
+    width: 370px;
+    height: 310px;
   }
 }
 
@@ -171,5 +185,26 @@
 
   .name {
     font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 450px) {
+  .image {
+    width: 340px;
+    height: 260px;
+  }
+}
+
+@media (max-width: 385px) {
+  .image {
+    width: 310px;
+    height: 220px;
+  }
+}
+
+@media (max-width: 360px) {
+  .image {
+    width: 290px;
+    height: 190px;
   }
 }
