@@ -69,7 +69,6 @@
   font-size: 1.1rem;
   font-weight: 300;
   color: #1f2937;
-  /* padding-left: 0.25rem; */
 }
 
 .point {
@@ -77,4 +76,88 @@
   color: rgb(31, 41, 55);
   font-weight: 600;
   font-size: 1.5rem;
+}
+
+@media (max-width: 1800px) {
+  .wrapper {
+    padding: 8rem 6rem 1rem;
+  }
+}
+
+@media (max-width: 1600px) {
+  .wrapper {
+    padding: 7rem 2rem 1.5rem;
+  }
+
+  .history {
+    gap: 0;
+  }
+
+  .heading {
+    font-size: 2rem;
+  }
+
+  .point {
+    font-size: 1.25rem;
+  }
+
+  .desc {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 1200px) {
+  .history {
+    flex-direction: column;
+    align-items: center;
+    padding: 0 4rem;
+    gap: 4rem;
+    padding: 0 1rem 3rem 1rem;
+  }
+
+  .text {
+    width: 100%;
+  }
+
+  .image {
+    width: 100%;
+  }
+
+  .photocontainer {
+    width: 320px;
+  }
+}
+
+@media (max-width: 800px) {
+  .history {
+    /* padding: 0 1rem; */
+    gap: 2.25rem;
+  }
+
+  .photocontainer {
+    width: 300px;
+  }
+
+  .name {
+    font-size: 1.2rem;
+  }
+
+  .rank {
+    font-size: 0.95rem;
+    text-align: center;
+  }
+
+  .desc {
+    font-size: 0.95rem;
+  }
+
+  .heading {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .history {
+    padding: 0 0 3rem 0;
+  }
 }

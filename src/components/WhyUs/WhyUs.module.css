@@ -81,3 +81,94 @@
   color: #1f2937;
   font-size: 1.25rem;
 }
+
+@media (max-width: 1600px) {
+  .text {
+    font-size: 0.9rem;
+  }
+
+  .section {
+    padding: 6rem 2rem;
+  }
+
+  .desc {
+    padding: 0;
+  }
+
+  .title {
+    font-size: 1.1rem;
+  }
+
+  .titlebox {
+    padding-bottom: 1rem;
+  }
+}
+
+@media (max-width: 1200px) {
+  .heading {
+    font-size: 2.25rem;
+  }
+
+  .card {
+    padding: 3rem 2rem 1rem;
+  }
+
+  .text {
+    font-size: 0.85rem;
+    line-height: 1.3;
+  }
+
+  .section {
+    padding: 6rem 0rem;
+  }
+}
+
+@media (max-width: 1000px) {
+  .allcards {
+    flex-direction: column;
+    gap: 3.5rem;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .desc {
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 1000px) {
+  .heading {
+    font-size: 1.75rem;
+  }
+
+  .desc {
+    font-size: 0.9rem;
+    line-height: 1.3;
+  }
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: 2.75rem 1.2rem 0;
+  }
+
+  .desc {
+    text-align: justify;
+  }
+
+  .titlebox {
+    padding-bottom: 1.5rem;
+  }
+}
+
+@media (max-width: 450px) {
+  .card {
+    padding: 2.75rem 1rem 0.25rem;
+  }
+
+  .text {
+    font-size: 0.8rem;
+  }
+}

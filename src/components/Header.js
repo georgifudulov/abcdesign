@@ -26,7 +26,7 @@ export default function Header() {
       </header>
       <header className={`mobile-header ${navOpen ? "open" : ""}`}>
         <div className="top-mobile-header">
-          <Logo id="headerlogo" onClick={() => setNavOpen(false)}/>
+          <Logo id="headerlogo" onClick={() => setNavOpen(false)} />
           <button
             className="mobile-open-btn"
             onClick={() => setNavOpen((prev) => !prev)}
@@ -34,7 +34,10 @@ export default function Header() {
             <FontAwesomeIcon icon={navOpen ? faXmark : faBars} />
           </button>
         </div>
-        <nav className={`mobile-nav ${navOpen ? "open" : ""}`} onClick={() => setNavOpen((prev) => !prev)}>
+        <nav
+          className={`mobile-nav ${navOpen ? "open" : ""}`}
+          onClick={() => setNavOpen((prev) => !prev)}
+        >
           <Link href="/">Начало</Link>
           <Link href="/services">Услуги</Link>
           <Link href="/projects">Проекти</Link>

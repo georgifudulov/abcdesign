@@ -27,7 +27,6 @@
 .list {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  /* grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); */
   column-gap: 4rem;
   row-gap: 5rem;
 }
@@ -115,4 +114,62 @@
 
 .card:hover .projecticon {
   transform: rotate(45deg) translateY(-0.4rem);
+}
+
+@media (max-width: 1750px) {
+  .wrapper {
+    padding: 7rem 6rem 6rem;
+  }
+}
+
+@media (max-width: 1500px) {
+  .list {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 3.5rem;
+  }
+
+  .wrapper {
+    padding: 7rem 3.5rem 6rem;
+  }
+
+  .header {
+    padding: 0;
+  }
+}
+
+@media (max-width: 1200px) {
+  .heading {
+    font-size: 2.25rem;
+  }
+}
+
+@media (max-width: 1000px) {
+  .heading {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .list {
+    grid-template-columns: repeat(1, 1fr);
+    row-gap: 3rem;
+  }
+
+  .heading {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 550px) {
+  .wrapper {
+    padding: 7rem 1.25rem 2rem;
+  }
+
+  .heading {
+    font-size: 1.5rem;
+  }
+
+  .name {
+    font-size: 1.25rem;
+  }
 }

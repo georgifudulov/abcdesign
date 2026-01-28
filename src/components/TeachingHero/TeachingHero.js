@@ -10,20 +10,15 @@ export default function TeachingHero() {
           Цялостен и базиран на проекти курс, предназначен да ви помогне да
           получите мечтаната си позиция в Архитектурния бранш.
         </p>
-        <div className={styles.imagecont}>
-          <Image
-            className={styles.image}
-            alt=""
-            src="/images/teachings_hero.jpg"
-            fill
-          />
-        </div>
       </div>
-      {/* <div className={styles.right}>
-        <div className={styles.chat}>
-          <Chat />
-        </div>
-      </div> */}
+      <div className={styles.imagecont}>
+        <Image
+          className={styles.image}
+          alt=""
+          src="/images/teachings_hero.jpg"
+          fill
+        />
+      </div>
     </section>
   );
 }
