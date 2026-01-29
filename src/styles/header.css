@@ -78,9 +78,8 @@ nav.desktop-nav {
 #headerlogo {
   position: absolute;
   z-index: 101;
-  top: 50%;
+  top: 10px;
   left: 10%;
-  transform: translateY(-50%);
 }
 
 nav.desktop-nav > a {
@@ -143,8 +142,7 @@ nav.mobile-nav.open {
 a.contact-btn {
   position: absolute;
   right: 10%;
-  top: 50%;
-  transform: translateY(-50%);
+  top: 10px;
   z-index: 101;
 }
 
