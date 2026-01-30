@@ -1,6 +1,6 @@
 .hero {
   width: 100vw;
-  padding: 9rem 8rem 9rem 8rem;
+  padding: 9rem 8rem 0rem 8rem;
   display: flex;
   flex-direction: row;
   flex-wrap: nowrap;
@@ -50,7 +50,7 @@
 
 @media (max-width: 1700px) {
   .hero {
-    padding: 9rem 4rem 9rem 4rem;
+    padding: 9rem 4rem 0 4rem;
   }
 
   .title {
@@ -65,7 +65,7 @@
 
 @media (max-width: 1500px) {
   .hero {
-    padding: 9rem 2.5rem;
+    padding: 9rem 2.5rem 0;
   }
 }
 
@@ -73,7 +73,7 @@
   .hero {
     flex-direction: column;
     align-items: center;
-    padding: 9rem 2.5rem 2rem;
+    padding: 9rem 2.5rem 0;
   }
 
   .imagecont {
@@ -128,7 +128,7 @@
   }
 
   .hero {
-    padding: 9rem 1.25rem 3rem;
+    padding: 9rem 1.25rem 0;
   }
 }
 

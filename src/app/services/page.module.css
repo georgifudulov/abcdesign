@@ -140,7 +140,7 @@
   }
 
   .headsection {
-    padding: 0;
+    padding: 0 8rem;
   }
 }
 
@@ -156,6 +156,18 @@
 
   .photocontainer {
     width: 600px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .headsection {
+    padding: 0 2rem;
+  }
+}
+
+@media (max-width: 850px) {
+  .headsection {
+    padding: 0;
   }
 }
 

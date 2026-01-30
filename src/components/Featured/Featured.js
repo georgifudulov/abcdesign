@@ -27,7 +27,7 @@ export default function Featured() {
           >
             {/* <img src={project.img}/> */}
             <Image
-              src="/images/content.png"
+              src={`/images/projects/${project.photo}`}
               draggable={false}
               alt={project.title}
               className={styles.image}

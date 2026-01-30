@@ -1,31 +1,38 @@
 const featured = [
   {
     id: 0,
-    slug: "hotels/project1",
-    title: "Хотел Проект 1",
-    description: "Хотел Проект 1 описание",
-    tags: ["tag1", "tag2", "tag3", "tag4"]
+    slug: "interior/ruslan",
+    title: "Руслан",
+    photo: "interior/ruslan/ruslan_main.png",
+    description:
+      "Луксозната фамилна резиденция е дом на три поколения от едно семейство, да посреща много гости и бизнес партньори.",
+    tags: ["Резиденция", "Интериор", "Качество"],
   },
   {
     id: 1,
-    slug: "interior-design/project3",
-    title: "Интериорен Проект 1",
-    description: "Интериорен Дизайн 1 описание",
-    tags: ["tag1", "tag2"]
+    slug: "multi-family/victoria-residence",
+    title: "Виктория Резидънс",
+    photo: "multifamily/victoria_residence/victoria_residence_main.png",
+    description:
+      "Многофамилна жилищна сграда на четири етажа, включваща двадесет и един апартамента с различна квадратура.",
+    tags: ["Жилище", "Многофамилна"],
   },
   {
     id: 2,
-    slug: "interior-design/project4",
-    title: "Интериорен Проект 2",
-    description: "Интериорен Дизайн 2 описание",
-    tags: ["tag1", "tag2", "tag3"]
+    slug: "multi-family/panorama-vinica",
+    title: "Панорама Виница",
+    photo: "multifamily/panorama_vinica/panorama_vinica_main.png",
+    description:
+      "Многофамилна жилищна сграда, разположена върху стръмен терен над кв. Виница, с разкриваща се панорамна гледка към морето.",
+    tags: ["Гледка", "Жилищна", "Практична"],
   },
   {
     id: 3,
-    slug: "hotels/project2",
-    title: "Хотел Проект 2",
-    description: "Хотел Проект 2 описание",
-    tags: ["tag1", "tag2", "tag3", "tag4"]
+    slug: "family-hotels/brigantina",
+    title: "Бригантина",
+    photo: "familyhotels/brigantina/brigantina_upscaled_main.png",
+    description: "Сградата е издигната на мястото където беше разположена лятната вила на великия оперен певец Николай Гяуров и оперната прима Мирела Френи.",
+    tags: ["Хотел", "История", "Крайбрежна"],
   },
 ];
 

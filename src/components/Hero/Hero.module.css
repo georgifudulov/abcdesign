@@ -3,16 +3,40 @@
   position: relative;
   background-size: cover;
   background-position: center;
-  background-color: #00000080;
+  background-color: #00000093;
   background-blend-mode: overlay;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: flex-start;
-  justify-content: center;
+  justify-content: space-between;
   gap: 4rem;
   width: 100vw;
-  height: 100dvh;
-  padding: 0 40% 2rem 7rem;
+  height: 880px;
+  padding: 12rem 8rem 7rem;
+  margin-bottom: 5rem;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  width: 900px;
+  height: 100%;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 1.5rem;
+}
+
+.photocontainer {
+  width: 500px;
+  aspect-ratio: 1 / 1;
+  position: relative;
+  overflow: hidden;
+  border-radius: 2rem;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
 }
 
 .heading {
@@ -20,6 +44,7 @@
   line-height: 1.3;
   font-size: 3rem;
   font-weight: 600;
+  margin-bottom: 3rem;
 }
 
 .description {
@@ -63,11 +88,16 @@
   align-items: center;
   justify-content: center;
   gap: 0.25rem;
+  position: absolute;
+  bottom: 12%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
 }
 
 .joined {
   font-size: 1rem;
-  font-weight: 400;
+  font-weight: 500;
   color: #dfdfdf;
   line-height: 1.5;
 }
@@ -90,6 +120,30 @@
   }
 }
 
+@media (max-height: 880px) {
+  .hero {
+    height: 800px;
+  }
+}
+
+@media (max-width: 1850px) {
+  .hero {
+    padding: 12rem 4rem 6rem;
+  }
+
+  .photocontainer {
+    width: 440px;
+  }
+
+  .heading {
+    font-size: 2.75rem;
+  }
+
+  .description {
+    font-size: 1.1rem;
+  }
+}
+
 @media (max-width: 1600px) {
   .heading {
     font-size: 2.5rem;
@@ -99,14 +153,22 @@
     font-size: 1rem;
   }
 
+  .text {
+    width: 800px;
+  }
+
   .joined {
     font-size: 0.95rem;
   }
+
+  .photocontainer {
+    width: 380px;
+  }
 }
 
-@media (max-width: 1300px) {
+@media (max-width: 1350px) {
   .hero {
-    padding: 0 2rem 3rem 2rem;
+    padding: 12rem 2rem 3rem 2rem;
   }
 
   .scroll {
@@ -121,6 +183,40 @@
   }
 }
 
+@media (max-width: 1200px) {
+  .hero {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 9rem 2rem 10rem 2rem;
+  }
+
+  .text {
+    align-self: flex-start;
+    width: 100%;
+    padding-right: 180px;
+  }
+
+  .heading {
+    margin-bottom: 1rem;
+    font-size: 2.25rem;
+  }
+
+  .photocontainer {
+    width: 400px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .text {
+    padding: 0;
+  }
+
+  .photocontainer {
+    width: 360px;
+  }
+}
+
 @media (max-width: 800px) {
   .heading {
     font-size: 2rem;
@@ -128,6 +224,7 @@
 
   .hero {
     gap: 2rem;
+    padding: 7rem 1.75rem 10rem 1.75rem;
   }
 
   .description {
@@ -137,10 +234,18 @@
   .joined {
     font-size: 0.9rem;
   }
+
+  .photocontainer {
+    width: 320px;
+  }
+
+  .faces {
+    bottom: 10%;
+  }
 }
 
-@media (max-width: 500px) {
-  .hero {
-    padding: 0 1.25rem 2rem 1.25rem;
+@media (max-width: 550px) {
+  .heading {
+    margin-bottom: 0;
   }
 }

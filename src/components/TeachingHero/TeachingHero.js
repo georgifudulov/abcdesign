@@ -14,7 +14,7 @@ export default function TeachingHero() {
       <div className={styles.imagecont}>
         <Image
           className={styles.image}
-          alt=""
+          alt="банер снимка обуения"
           src="/images/teachings_hero.jpg"
           fill
         />

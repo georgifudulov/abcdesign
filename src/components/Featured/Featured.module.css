@@ -6,7 +6,7 @@
   flex-wrap: nowrap;
   align-items: flex-start;
   justify-content: flex-start;
-  padding: 8rem 14rem;
+  padding: 0 14rem 8rem;
   gap: 4rem;
 }
 
@@ -214,7 +214,17 @@
 
 @media (max-width: 1600px) {
   .section {
-    padding: 6rem;
+    padding: 0 6rem 6rem;
+  }
+
+  .heading {
+    font-size: 2.25rem;
+  }
+}
+
+@media (max-width: 1400px) {
+  .section {
+    padding: 0 3rem 3rem;
   }
 
   .heading {
@@ -225,12 +235,16 @@
 @media (max-width: 1200px) {
   .section {
     gap: 2.25rem;
-    padding: 4rem 4rem;
+    padding: 0 4rem 4rem;
     height: auto;
   }
 
   .project {
     aspect-ratio: 16 / 9;
+  }
+
+  .desc {
+    display: none;
   }
 
   .cards {
@@ -241,6 +255,8 @@
 
   .title {
     transform: translateY(0) scale(1) !important;
+    bottom: 2%;
+    font-size: 1.05rem;
   }
 
   .desc {
@@ -253,10 +269,6 @@
     transform: translateY(0) !important;
   }
 
-  .title {
-    font-size: 1.2rem;
-  }
-
   .desc {
     font-size: 0.85rem;
   }
@@ -264,7 +276,7 @@
 
 @media (max-width: 1000px) {
   .section {
-    padding: 4rem 2rem;
+    padding: 0 4rem 2rem;
   }
 
   .tag {
@@ -282,10 +294,6 @@
 }
 
 @media (max-width: 850px) {
-  .section {
-    padding: 4rem 2rem;
-  }
-
   .cards {
     grid-template-columns: repeat(1, 1fr);
     gap: 3rem;
@@ -298,9 +306,17 @@
   .desc {
     bottom: 15%;
   }
+
+  .title {
+    font-size: 1.25rem;
+  }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 650px) {
+  .section {
+    padding: 0 2rem 2rem;
+  }
+
   .head {
     flex-direction: column;
     align-items: center;
@@ -329,7 +345,7 @@
 
 @media (max-width: 500px) {
   .section {
-    padding: 4rem 1.25rem;
+    padding: 0 1.25rem 1.25rem;
   }
 }
 

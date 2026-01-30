@@ -1,11 +1,12 @@
 .section {
   display: flex;
   width: 100%;
-  padding: 10rem 5rem;
+  padding: 3rem 5rem 10rem;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 1.5rem;
+  margin-bottom: -100px;
 }
 
 .heading {
@@ -88,7 +89,7 @@
   }
 
   .section {
-    padding: 6rem 2rem;
+    padding: 1rem 2rem 6rem;
   }
 
   .desc {
@@ -119,7 +120,8 @@
   }
 
   .section {
-    padding: 6rem 0rem;
+    padding: 0 0 3rem;
+    margin-bottom: -20px;
   }
 }
 
@@ -146,6 +148,12 @@
   .desc {
     font-size: 0.9rem;
     line-height: 1.3;
+  }
+}
+
+@media (max-width: 800px) {
+  .section {
+    margin-bottom: 0;
   }
 }
 

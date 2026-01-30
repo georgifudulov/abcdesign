@@ -5,7 +5,7 @@
   flex-wrap: nowrap;
   align-items: stretch;
   justify-content: center;
-  padding: 6rem 12rem;
+  padding: 4rem 6rem 12rem;
   gap: 10rem;
 }
 
@@ -71,7 +71,7 @@
 
 @media (max-width: 1600px) {
   .section {
-    padding: 6rem 3rem;
+    padding: 3rem 6rem 3rem;
   }
 
   .heading {
@@ -85,7 +85,7 @@
 
 @media (max-width: 1200px) {
   .section {
-    padding: 6rem 12rem;
+    padding: 2.5rem 6rem 12rem;
     gap: 6rem;
   }
   .content {
@@ -109,7 +109,7 @@
 
 @media (max-width: 1000px) {
   .section {
-    padding: 6rem 6rem;
+    padding: 3rem 6rem 6rem;
   }
 
   .text {
@@ -121,9 +121,15 @@
   }
 }
 
+@media (max-width: 850px) {
+  .photo {
+    border-radius: 1rem;
+  }
+}
+
 @media (max-width: 700px) {
   .section {
-    padding: 6rem 3rem;
+    padding: 2.5rem 3rem 3.5rem;
   }
 
   .heading {
@@ -139,9 +145,14 @@
   }
 }
 
+@media (max-width: 550px) {
+  .section {
+    padding: 2rem 1.5rem 3rem;
+  }
+}
+
 @media (max-width: 500px) {
   .section {
-    padding: 6rem 1.5rem;
     gap: 4rem;
   }
 
@@ -159,5 +170,6 @@
 
   .desc {
     font-size: 0.95rem;
+    text-align: justify;
   }
 }

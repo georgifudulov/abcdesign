@@ -35,6 +35,7 @@
   color: #4e4e4e;
   width: 100%;
   line-height: 1.4;
+  text-align: justify;
 }
 
 @media (max-width: 1600px) {
@@ -66,9 +67,9 @@
     padding: 1rem 4rem 4rem;
   }
 
-  .desc {
+  /* .desc {
     text-align: justify;
-  }
+  } */
 }
 
 @media (max-width: 800px) {

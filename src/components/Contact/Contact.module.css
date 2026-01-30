@@ -5,7 +5,7 @@
   flex-wrap: nowrap;
   align-items: stretch;
   justify-content: stretch;
-  padding: 10rem 12rem;
+  padding: 4rem 12rem 7rem;
   gap: 5rem;
 }
 
@@ -68,7 +68,7 @@
   }
 
   .section {
-    padding: 6rem 4rem;
+    padding: 2rem 4rem 6rem;
   }
 
   .content {
@@ -107,7 +107,7 @@
 
 @media (max-width: 650px) {
   .section {
-    padding: 2.5rem 2rem;
+    padding: 0 2rem 2.5rem;
     gap: 1.5rem;
   }
 
@@ -123,7 +123,7 @@
 
 @media (max-width: 400px) {
   .section {
-    padding: 2.5rem 1rem;
+    padding: 0 1rem 2.5rem;
   }
 
   .heading {
