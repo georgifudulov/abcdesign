@@ -10,7 +10,7 @@ export default function ProjectsMap() {
       <h3 className={styles.title}>Всички Въведени Обекти</h3>
       <section className={styles.map}>
         <APIProvider apiKey={process.env.NEXT_PUBLIC_MAPS_KEY}>
-          <Map defaultCenter={{ lat: 43.450, lng: 27.5 }} defaultZoom={8}>
+          <Map defaultCenter={{ lat: 43.219, lng: 27.925 }} defaultZoom={11}>
             {waypoints.map((p) => (
               <Marker
                 key={p.id}

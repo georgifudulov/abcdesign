@@ -83,7 +83,7 @@
 .maindesc {
   color: #e5e7eb;
   font-size: 1.2rem;
-  padding: 0 16rem;
+  padding: 0 20rem;
   text-align: center;
   margin-bottom: 4rem;
 }
@@ -99,7 +99,7 @@
 
   .maindesc {
     font-size: 1.1rem;
-    padding: 0 8rem;
+    padding: 0 18rem;
   }
 
   .title {
@@ -145,15 +145,17 @@
   }
 
   .maindesc {
-    padding: 0;
+    padding: 0 10rem;
   }
 
   .section {
     gap: 1rem;
   }
+}
 
-  .icon {
-    /* transform: translate(-50%, 0); */
+@media (max-width: 900px) {
+  .maindesc {
+    padding: 0 4rem;
   }
 }
 
@@ -177,6 +179,7 @@
     text-align: justify;
     font-size: 0.9rem;
     margin-bottom: 3rem;
+    padding: 0;
   }
 
   .heading {

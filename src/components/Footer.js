@@ -3,11 +3,7 @@ import "@/styles/footer.css";
 import Logo from "./Logo/Logo";
 import GF from "./GF/GF";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import {
-  faLinkedin,
-  faXTwitter,
-  faFacebook,
-} from "@fortawesome/free-brands-svg-icons";
+import { faFacebook } from "@fortawesome/free-brands-svg-icons";
 import { faPhone, faEnvelope } from "@fortawesome/free-solid-svg-icons";
 
 export default function Footer() {
@@ -22,31 +18,13 @@ export default function Footer() {
           </p>
           <div className="socialmedia">
             <a
-              href="https://linkedin.com"
-              className="socialicon"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-            >
-              <FontAwesomeIcon icon={faLinkedin} />
-            </a>
-            <a
-              href="https://facebook.com"
+              href="https://www.facebook.com/profile.php?id=100036755185842"
               className="socialicon"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Facebook"
             >
               <FontAwesomeIcon icon={faFacebook} />
-            </a>
-            <a
-              href="https://x.com"
-              className="socialicon"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Twitter / X"
-            >
-              <FontAwesomeIcon icon={faXTwitter} />
             </a>
           </div>
         </div>

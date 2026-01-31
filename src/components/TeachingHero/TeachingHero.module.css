@@ -91,6 +91,7 @@
 
   .desc {
     text-align: center;
+    padding: 0 10rem;
   }
 }
 
@@ -104,13 +105,21 @@
   }
 
   .desc {
-    text-align: justify;
     font-size: 0.95rem;
+    padding: 0 4rem;
   }
 
   .title {
     font-size: 1.75rem;
     text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .desc {
+    font-size: 0.9rem;
+    text-align: justify;
+    padding: 0;
   }
 }
 
@@ -121,10 +130,6 @@
 
   .title {
     font-size: 1.5rem;
-  }
-
-  .desc {
-    font-size: 0.9rem;
   }
 
   .hero {
