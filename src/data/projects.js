@@ -26,7 +26,6 @@ const projects = [
           "/images/projects/individual/sv_nikola/schema/sv_nikola_schema_3.jpg",
         ],
       },
-
       {
         id: 1,
         slug: "oreshak",
@@ -43,7 +42,6 @@ const projects = [
           "/images/projects/individual/oreshak/oreshak_2.png",
         ],
       },
-
       {
         id: 2,
         slug: "benkovski",
@@ -60,7 +58,6 @@ const projects = [
           "/images/projects/individual/benkovski/benkovski_2.png",
         ],
       },
-
       {
         id: 3,
         slug: "skalata",
@@ -82,7 +79,6 @@ const projects = [
           "/images/projects/individual/skalata/schema/skalata_schema_4.jpg",
         ],
       },
-
       {
         id: 4,
         slug: "selena",
@@ -114,7 +110,6 @@ const projects = [
           "/images/projects/individual/selena/schema/selena_schema_5.jpg",
         ],
       },
-
       {
         id: 5,
         slug: "manastirski-rid",
@@ -132,6 +127,132 @@ const projects = [
           "/images/projects/individual/manastirski_rid/manastirski_rid_3.png",
           "/images/projects/individual/manastirski_rid/schema/manastirski_rid_schema_1.jpg",
           "/images/projects/individual/manastirski_rid/schema/manastirski_rid_schema_2.jpg",
+        ],
+      },
+      {
+        id: 27,
+        slug: "bojenska",
+        title: "Боженска Къща",
+        description:
+          "Сградата е изградена в тиха зона на 4км.  от гр. Варна. Теренът е стръмен е позволява отплична панорама както към близката гора така и към морето. Проекта пресъздава традиционна българска къща от боженския край. За целата са използвани характерни строителни материали – вароциментова мазилка, дърво и камък. Сутерен - На това нива са разположени гараж за 2 автомобила, склад и котелно. 1 етаж- Това е основния жилищен етаж- тук са разположени помещенията от функционална група „ден”- дневната с трапезария и кухня, антре, баня и тоалет. Характерно за традиционната стилистиката на проекта е предвиждането на обширен чардак с директната връзка с терена чрез външна дървена стълба. 2 етаж - Тук  се намират три спални. Две от тях  имат  индивидуален излаз на балкони с  югозападно и югоизточно изложение и разполагат със самостоятелни бани.",
+        address: "С.О. Ракитника, гр. Варна",
+        year: "2010 - 2012",
+        area: "240 кв.м",
+        area2: "80 кв.м",
+        contractor: "Перинов и Синове ЕООД",
+        main: "individual/bojenska/bojenska_main.png",
+        photos: [
+          "/images/projects/individual/bojenska/bojenska_main.png",
+          "/images/projects/individual/bojenska/bojenska_2.png",
+          "/images/projects/individual/bojenska/bojenska_3.png",
+          "/images/projects/individual/bojenska/bojenska_4.png",
+        ],
+      },
+      {
+        id: 28,
+        slug: "panorama",
+        title: "Панорама",
+        description:
+          "Индивидуална жилищна сграда, състои се от два жилищни етажа етажа полувкопан сутерен и мансарден етаж. Сутерен - На този етаж се помещават двоен гараж, котелно и складово помещение. 1 етаж - На това ниво са разположени главния вход и дневния тракт включващ дневна, трапезария и кухня обединени в едно пространство. По цялото лице на дневната е разположен балкон. 2 етаж - Тук са разположени помещенията от функционална група ”нощ” – три  спални с два блакона и два снитарни възела. Мансарден етаж- Спалня с кабинет",
+        address: "м-ст Евксиноград, гр. Варна",
+        year: "2009 - 2012",
+        area: "320 кв.м",
+        area2: "90 кв.м",
+        contractor: "Светлозар Симеонов",
+        main: "individual/panorama/panorama_main.png",
+        photos: [
+          "/images/projects/individual/panorama/panorama_main.png",
+          "/images/projects/individual/panorama/panorama_2.png",
+          "/images/projects/individual/panorama/panorama_3.png",
+          "/images/projects/individual/panorama/panorama_4.png",
+          "/images/projects/individual/panorama/panorama_5.png",
+        ],
+      },
+      {
+        id: 29,
+        slug: "zoldi",
+        title: "Золди",
+        description:
+          "Вилната сграда е съставена от 4 самостоятелни апартамента за сезонно отдаване под наем. Те са разположени на три нива като за всеки е осигурен самостоятелен вход отвън. Апартаментите са преходни. Два от тях с по една спалня и два с по две спални. Голямата денивелация на терена позволява за всеки един да се осигури тераса и отлична морска панорама.",
+        address: "С.О. Ален Мак, гр. Варна",
+        year: "2007 - 2008",
+        area: "271 кв.м",
+        area2: "46 кв.м",
+        contractor: "Золди-БГ ООД",
+        main: "individual/zoldi/zoldi_main.png",
+        photos: [
+          "/images/projects/individual/zoldi/zoldi_main.png",
+          "/images/projects/individual/zoldi/zoldi_2.png",
+          "/images/projects/individual/zoldi/zoldi_3.JPG",
+        ],
+      },
+      {
+        id: 30,
+        slug: "bella-vista",
+        title: "Бела Виста",
+        description:
+          "Проекта предвижда основен ремонт с реконструкция, пристрояване и надстрояване на съществуваща едноетажна жилина сграда с гараж. Новото решение предлага и изграждане на нов вътрешен асансьор обслужващ всички етажи. В Сутерена са предвидени – гараж за три автомобила, киносалон и складово пшомещение. Приземен етаж- главен вход с атре, дневна с кухня и кът за хранене, официална гостна с кухня, фитнес и кабинет 1 етаж - 3 сплани с луксозни бани и дрешници.",
+        address: "Valley Vista Blvd., Los Angeles",
+        year: "2021 - 2022",
+        area: "280 кв.м",
+        area2: "810 кв.м",
+        main: "individual/bellavista/bella_vista_main.png",
+        photos: [
+          "/images/projects/individual/bellavista/bella_vista_main.png",
+          "/images/projects/individual/bellavista/bella_vista_3.png",
+          "/images/projects/individual/bellavista/bella_vista_2.png",
+        ],
+      },
+      {
+        id: 31,
+        slug: "veselina",
+        title: "Веселина",
+        description:
+          "Сградата е предназначена за целогодишно използване и е разположена на равен терен. Подходът към сградата е откъм запад и има въззможност за паркиране на три автомобила. 1 етаж - Разположен на нивото на терена с възможност директно да се излиза от самата дневна. Тук се намира обширна дневна с кът за хранене. Осигурена е напосредствена връзка с кухнята- отделена с портална плъзгаща врата. На това ниво са изградени още – тоалет, перално и складово помещение. 2 етаж - Две спални с обща баня и тоалет и тераса. Просторна родителска спалня ссъс собствен санитарен възел.",
+        address: "кв. Виница, гр. Варна",
+        year: "2011 - 2011",
+        area: "80 кв.м",
+        area2: "185 кв.м",
+        contractor: "Хрупи Ленд ООД",
+        main: "individual/veselina/veselina_main.jpg",
+        photos: [
+          "/images/projects/individual/veselina/veselina_main.jpg",
+          "/images/projects/individual/veselina/veselina_2.jpg",
+          "/images/projects/individual/veselina/veselina_3.jpg",
+          "/images/projects/individual/veselina/veselina_4.jpg",
+        ],
+      },
+      {
+        id: 32,
+        slug: "blue-lagoon",
+        title: "Синята Лагуна",
+        description:
+          "Идеен проект за комплекс от наколни бунгала в акваторията на о-в Тонга. Комплекса се състои от луксозни бунгала за сезонно ползване. Изградени са от местни дървесни видове според  традиции. Всяка единица разполага с обширна тераса над мосрското ниво и плаващ кей за моторни лодки. Всички бунгала са свързани с дървен кей за обслужване и достп откъм сушата.",
+        address: "о-в Тонга",
+        year: "2021 - 2021",
+        area: "95 кв.м",
+        main: "individual/bluelagoon/blue_lagoon_main.png",
+        photos: [
+          "/images/projects/individual/bluelagoon/blue_lagoon_main.png",
+          "/images/projects/individual/bluelagoon/blue_lagoon_2.png",
+          "/images/projects/individual/bluelagoon/blue_lagoon_3.png",
+        ],
+      },
+      {
+        id: 33,
+        slug: "lodges",
+        title: "Хижи и Бунгала",
+        description:
+          "Проекта предвижда няколко типови хижи на две нива и  бунгала на един етаж. Отделните модули предлагат жилища за временно ползване с 1 до 6 спални. Семейните хижи са предвидени да приютяват няколко приятелски семейства с обща голяма дневна и кухня и отделни спални. Хижите са планирани да задоволяват френския пазар за курортни и ваканционни селища в планината и гората. Предвидено е да са изцяло изградени от дърво, камъни и други екологични материали с ниски въглеродни емисии. Площите на отделните сгради варират от 50 до 300кв.м.",
+        address: "няма",
+        year: "2009 - 2009",
+        area: "50 кв. м - 300 кв.м",
+        main: "individual/lodges/lodges_main.png",
+        photos: [
+          "/images/projects/individual/lodges/lodges_main.png",
+          "/images/projects/individual/lodges/lodges_2.png",
+          "/images/projects/individual/lodges/lodges_3.png",
+          "/images/projects/individual/lodges/lodges_4.png",
         ],
       },
     ],
