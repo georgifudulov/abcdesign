@@ -1,6 +1,4 @@
-import projects from "@/data/projects";
 import { notFound } from "next/navigation";
-import { React } from "next/dist/server/route-modules/app-page/vendored/rsc/entrypoints";
 import Link from "next/link";
 import styles from "./page.module.css";
 import MainButton from "@/components/MainButton/MainButton";
@@ -10,18 +8,82 @@ import {
   faLocationDot,
   faArrowUp,
 } from "@fortawesome/free-solid-svg-icons";
+import { getCategory } from "@/lib/helper";
+import JsonLd from "@/components/JsonLd/JsonLd";
 
-export default function CategoryPage({ params }) {
-  const { category } = React.use(params);
-  const project = projects.find((project) => project.slug === category);
-  if (!project) {
+export async function generateMetadata({ params }) {
+  const resolvedParams = await params;
+  const category = getCategory(resolvedParams.category);
+
+  if (!category) {
+    return {
+      title: "Проекти",
+    };
+  }
+
+  return {
+    title: `${category.title} проекти`,
+    description: `Разгледайте реализирани проекти в категория ${category.title} от ABC Дизайн.`,
+    openGraph: {
+      title: `${category.title} проекти`,
+      description: `Реализирани ${category.title} проекти от архитектурно студио ABC Дизайн.`,
+    },
+  };
+}
+
+export default async function CategoryPage({ params }) {
+  const resolvedParams = await params;
+  const category = getCategory(resolvedParams.category);
+  if (!category) {
     notFound();
   }
 
+  const categorySchema = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: `${category.title} проекти`,
+    description: `Реализирани проекти в категория ${category.title}`,
+    hasPart: {
+      "@type": "ItemList",
+      itemListElement: category.allProjects.map((project, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        url: `https://www.abcdesign.bg/projects/${category.slug}/${project.slug}`,
+        item: {
+          "@type": "CreativeWork",
+          name: project.title,
+          image: `https://www.abcdesign.bg/images/projects/${project.main}`,
+          dateCreated: project.year?.split(" - ")[0],
+        },
+      })),
+    },
+  };
+
+  const breadcrumbsSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Проекти",
+        item: "https://www.abcdesign.bg/projects",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: category.title,
+        item: `https://www.abcdesign.bg/projects/${category.slug}`,
+      },
+    ],
+  };
+
   return (
     <section className={styles.wrapper}>
+      <JsonLd data={categorySchema} />
+      <JsonLd data={breadcrumbsSchema} id="breadcrumbs-schema" />
       <div className={styles.header}>
-        <h1 className={styles.heading}>{project.title}</h1>
+        <h1 className={styles.heading}>{category.title}</h1>
         <MainButton
           href="/projects"
           text="Проекти"
@@ -30,10 +92,10 @@ export default function CategoryPage({ params }) {
         />
       </div>
       <ul role="list" className={styles.list}>
-        {project.allProjects.map((data) => (
+        {category.allProjects.map((data) => (
           <li key={data.id} className={styles.li}>
             <Link
-              href={`/projects/${project.slug}/${data.slug}`}
+              href={`/projects/${resolvedParams.category}/${data.slug}`}
               className={styles.card}
             >
               <img

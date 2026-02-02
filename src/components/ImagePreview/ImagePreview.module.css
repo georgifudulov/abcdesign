@@ -73,7 +73,7 @@
   position: fixed;
   inset: 0;
   background: rgba(0, 0, 0, 0.9);
-  z-index: 9999;
+  z-index: 9998;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -98,6 +98,7 @@
   border: none;
   color: white;
   cursor: pointer;
+  z-index: 9999;
 }
 
 @media (max-height: 800px) {

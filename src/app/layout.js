@@ -5,25 +5,63 @@ import "./reset.css";
 import "@fortawesome/fontawesome-svg-core/styles.css";
 import { config } from "@fortawesome/fontawesome-svg-core";
 import FloatingChat from "@/components/FloatingChat/FloatingChat";
+import { Rubik } from "next/font/google";
+
+const rubik = Rubik({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700", "800", "900"],
+  style: ["normal", "italic"],
+  display: "swap",
+});
 
 config.autoAddCss = false;
+
+export const metadata = {
+  metadataBase: new URL("https://www.abcdesign.bg"),
+
+  title: {
+    default: "ABC Дизайн – Архитектура и Дизайн във Варна",
+    template: "%s | ABC Дизайн",
+  },
+
+  description:
+    "Проектантско бюро в град Варна, специализирано в индивидуалните и многофамилни жилищни сгради.",
+
+  openGraph: {
+    type: "website",
+    siteName: "ABC Дизайн",
+    title: "ABC Дизайн – Архитектура и Дизайн във Варна",
+    description:
+      "Проектантско бюро във Варна, работещо в областта на жилищната архитектура.",
+    images: [
+      {
+        url: "/images/og-image.png",
+        width: 1200,
+        height: 630,
+      },
+    ],
+    locale: "bg_BG",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    images: ["/images/og-image.png"],
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
+  },
+};
 
 export default function RootLayout({ children }) {
   return (
     <html lang="bg">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="true"
-        />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
-          rel="stylesheet"
-        />
-      </head>
-      <body>
+      <body className={rubik.className}>
         <Header />
         <main>{children}</main>
         <FloatingChat />

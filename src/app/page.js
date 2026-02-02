@@ -6,10 +6,41 @@ import Info from "@/components/Info/Info";
 import Contact from "@/components/Contact/Contact";
 import ProjectsMap from "@/components/ProjectsMap/ProjectsMap";
 import SocialMedia from "@/components/SocialMedia/SocialMedia";
+import JsonLd from "@/components/JsonLd/JsonLd";
 
 export default function Home() {
+  const homeSchema = {
+    "@context": "https://schema.org",
+    "@type": "ArchitecturalService",
+    "@id": "https://www.abcdesign.bg/#official",
+    name: "ABC Дизайн",
+    image: "https://www.abcdesign.bg/images/og-image.png",
+    url: "https://www.abcdesign.bg",
+    telephone: "+359888490761",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "16 ул. Славянска",
+      addressLocality: "Варна",
+      postalCode: "9000",
+      addressCountry: "BG",
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: 43.2056,
+      longitude: 27.9234,
+    },
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "09:00",
+      closes: "18:00",
+    },
+    sameAs: ["https://www.facebook.com/profile.php?id=100036755185842"],
+  };
+
   return (
     <>
+      <JsonLd data={homeSchema} />
       <Hero />
       <SocialMedia />
       <Featured />

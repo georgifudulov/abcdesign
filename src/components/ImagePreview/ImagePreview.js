@@ -72,7 +72,7 @@ export default function ImagePreview({ images }) {
           >
             <Image
               src={images[index]}
-              alt=""
+              alt="gallery photo"
               fill
               sizes="100vw"
               priority

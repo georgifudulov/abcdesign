@@ -3,10 +3,43 @@ import Stats from "@/components/Stats/Stats";
 import Contact from "@/components/Contact/Contact";
 import MainButton from "@/components/MainButton/MainButton";
 import WhyUs from "@/components/WhyUs/WhyUs";
+import JsonLd from "@/components/JsonLd/JsonLd";
+
+export const metadata = {
+  title: "За нас",
+  description:
+    "Науете повече за ABC Дизайн и архитект Веселин Василев, опит, подходи и история.",
+};
 
 export default function About() {
+  const aboutSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "@id": "https://www.abcdesign.bg/about/#webpage",
+        url: "https://www.abcdesign.bg/about",
+        name: "За нас | ABC Дизайн",
+        description:
+          "Науете повече за ABC Дизайн и архитект Веселин Василев, опит, подходи и история.",
+      },
+      {
+        "@type": "Person",
+        name: "арх. Веселин Василев",
+        jobTitle: "Основател и Главен архитект",
+        worksFor: {
+          "@id": "https://www.abcdesign.bg/#official",
+        },
+        description: "Архитект с над 20 години опит в проектирането.",
+        image: "https://www.yourstudio.bg/images/manager.png",
+        sameAs: ["https://www.linkedin.com/in/veselin-vasilev-a2530638/"],
+      },
+    ],
+  };
+  
   return (
     <div className={styles.wrapper}>
+      <JsonLd data={aboutSchema} />
       <section className={styles.history}>
         <div className={styles.image}>
           <div className={styles.photocontainer}>

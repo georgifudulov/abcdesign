@@ -1,64 +1,119 @@
-import projects from "@/data/projects";
 import { notFound } from "next/navigation";
-import { React } from "next/dist/server/route-modules/app-page/vendored/rsc/entrypoints";
 import styles from "./page.module.css";
 import Featured from "@/components/Featured/Featured";
 import Contact from "@/components/Contact/Contact";
-import Slider from "@/components/Slider/Slider";
 import MainButton from "@/components/MainButton/MainButton";
-import ProjectsMap from "@/components/ProjectsMap/ProjectsMap";
 import ImagePreview from "@/components/ImagePreview/ImagePreview";
+import { getProject, getCategory } from "@/lib/helper";
+import JsonLd from "@/components/JsonLd/JsonLd";
 
-export default function ProjectPage({ params }) {
-  const { category, project } = React.use(params);
+export async function generateMetadata({ params }) {
+  const resolvedParams = await params;
+  const project = getProject(resolvedParams.category, resolvedParams.project);
+  const category = getCategory(resolvedParams.category);
 
-  const currentCategory = projects.find((c) => c.slug === category);
+  if (!project) {
+    return {
+      title: "Проекти",
+    };
+  }
 
-  if (!currentCategory) {
+  return {
+    title: `${project.title} проект от ABC Дизайн`,
+    description: `Проект ${project.title} в категория ${category.title}, реализиран от ABC Дизайн.`,
+    openGraph: {
+      title: `${project.title} проект`,
+      description: `${project.title} реализиран архитектурно студио ABC Дизайн в категория ${category.title}`,
+    },
+  };
+}
+
+export default async function ProjectPage({ params }) {
+  const resolvedParams = await params;
+  const project = getProject(resolvedParams.category, resolvedParams.project);
+  const category = getCategory(resolvedParams.category);
+
+  if (!category || !project) {
     notFound();
   }
 
-  const currentProject = currentCategory.allProjects.find(
-    (p) => p.slug === project,
-  );
+  const projectSchema = {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    name: project.title,
+    description: project.description,
+    image: project.photos.map((photo) => `https://www.abcdesign.bg${photo}`),
+    dateCreated: project.year?.split(" - ")[0],
+    locationCreated: {
+      "@type": "Place",
+      address: project.address,
+    },
+    creator: {
+      "@type": "Organization",
+      name: "ABC Дизайн",
+      url: "https://www.abcdesign.bg",
+    },
+    isPartOf: {
+      "@type": "CollectionPage",
+      name: category.title,
+      url: `https://www.abcdesign.bg/projects/${category.slug}`,
+    },
+  };
 
-  if (!currentProject) {
-    notFound();
-  }
+  const breadcrumbsSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Проекти",
+        item: "https://www.abcdesign.bg/projects",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: category.title,
+        item: `https://www.abcdesign.bg/projects/${category.slug}`,
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: project.title,
+        item: `https://www.abcdesign.bg/projects/${category.slug}/${project.slug}`,
+      },
+    ],
+  };
 
   return (
     <article className={styles.article}>
+      <JsonLd data={projectSchema} />
+      <JsonLd data={breadcrumbsSchema} id="breadcrumbs-schema" />
       <section className={styles.slider}>
-        {/* <Slider images={currentProject.photos} /> */}
-        <ImagePreview images={currentProject.photos} />
+        <ImagePreview images={project.photos} />
       </section>
-      <h1 className={styles.heading}>{currentProject.title}</h1>
+      <h1 className={styles.heading}>{project.title}</h1>
       <section className={styles.details}>
-        <p className={styles.desc}>{currentProject.description}</p>
-        {currentProject.address && (
-          <p className={styles.desc}>Локация: {currentProject.address}</p>
+        <p className={styles.desc}>{project.description}</p>
+        {project.address && (
+          <p className={styles.desc}>Локация: {project.address}</p>
         )}
-        {currentProject.year && (
-          <p className={styles.desc}>Времетраене: {currentProject.year}</p>
+        {project.year && (
+          <p className={styles.desc}>Времетраене: {project.year}</p>
         )}
-        {currentProject.area2 && (
-          <p className={styles.desc}>ЗП: {currentProject.area2}</p>
-        )}
-        {currentProject.area && (
-          <p className={styles.desc}>РЗП: {currentProject.area}</p>
-        )}
-        {currentProject.contractor && (
-          <p className={styles.desc}>Възложител: {currentProject.contractor}</p>
+        {project.area2 && <p className={styles.desc}>ЗП: {project.area2}</p>}
+        {project.area && <p className={styles.desc}>РЗП: {project.area}</p>}
+        {project.contractor && (
+          <p className={styles.desc}>Възложител: {project.contractor}</p>
         )}
         <MainButton
-          href={`/projects/${currentCategory.slug}`}
-          text={`Всички ${currentCategory.title}`}
+          href={`/projects/${category.slug}`}
+          text={`Всички ${category.title}`}
           showArrow={true}
           asLink={true}
         />
       </section>
       <Featured />
-      {/* <ProjectsMap /> */}
       <Contact />
     </article>
   );
