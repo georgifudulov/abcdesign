@@ -1,11 +1,11 @@
-import Script from "next/script";
-
-export default function JsonLd({ data, id = "structured-data" }) {
+export default function JsonLd({ data, id }) {
   return (
-    <Script
+    <script
       id={id}
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify(data),
+      }}
     />
   );
 }
