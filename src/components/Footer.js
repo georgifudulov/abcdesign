@@ -13,7 +13,7 @@ export default function Footer() {
         <div className="topleft">
           <Logo id="footerlogo" />
           <p className="footerdescription">
-            Архитектура с ясна идея и смисъл. Проекти и създадени за реалния
+            Архитектура с ясна идея и смисъл. Проекти създадени за реалния
             живот.
           </p>
           <div className="socialmedia">
