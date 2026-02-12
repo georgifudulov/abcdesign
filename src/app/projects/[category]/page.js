@@ -43,7 +43,7 @@ export default async function CategoryPage({ params }) {
     "@type": "CollectionPage",
     name: `${category.title} проекти`,
     description: `Реализирани проекти в категория ${category.title}`,
-    hasPart: {
+    mainEntity: {
       "@type": "ItemList",
       numberOfItems: category.allProjects.length,
       itemListElement: category.allProjects.map((project, index) => ({
