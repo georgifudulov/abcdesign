@@ -17,18 +17,22 @@ export default function Teachings() {
     name: "Индивидуална програма за обучения по BIM, CAD и Revit",
     description: metadata.description,
     provider: {
-      "@type": "ArchitecturalService",
+      "@type": "LocalBusiness",
       name: "ABC Дизайн",
       "@id": "https://www.abcdesign.bg/#official",
     },
     hasCourseInstance: {
       "@type": "CourseInstance",
-      courseMode: "Individual",
-      instructionalProgramMethod: "Practical focus in real environment",
+      courseMode: ["Individual", "Onsite", "Online"],
+      description: "Практически насочено обучение в реална работна среда.",
       location: {
         "@type": "Place",
         name: "Присъствено / Онлайн",
-        address: "гр. Варна, България",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Варна",
+          addressCountry: "BG",
+        },
       },
     },
     coursePrerequisites: "Revit, AutoCAD, BIM 360, Autodesk Construction Cloud",

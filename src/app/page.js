@@ -11,7 +11,8 @@ import JsonLd from "@/components/JsonLd/JsonLd";
 export default function Home() {
   const homeSchema = {
     "@context": "https://schema.org",
-    "@type": "ArchitecturalService",
+    "@type": "LocalBusiness",
+    additionalType: "http://www.wikidata.org/entity/Q170658",
     "@id": "https://www.abcdesign.bg/#official",
     name: "ABC Дизайн",
     image: "https://www.abcdesign.bg/images/og-image.png",

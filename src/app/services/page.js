@@ -17,7 +17,7 @@ export default function Services() {
     "@type": "Service",
     serviceType: "Architectural Services",
     provider: {
-      "@type": "ArchitecturalService",
+      "@type": "ProfessionalService",
       "@id": "https://www.abcdesign.bg/#official",
       name: "ABC Дизайн",
       address: {
@@ -33,20 +33,13 @@ export default function Services() {
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Архитектурни и консултантски услуги",
-      itemListElement: allServices.map((service) => ({
+      itemListElement: allServices.map((service, index) => ({
         "@type": "ListItem",
-        position: service.id + 1,
+        position: index + 1,
         item: {
           "@type": "Service",
           name: service.heading,
-          description: service.description,
-          offers: {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: service.items.join(", "),
-            },
-          },
+          description: `${service.description} Включва: ${service.items.join(", ")}`,
         },
       })),
     },

@@ -46,17 +46,29 @@ export default async function ProjectPage({ params }) {
     dateCreated: project.year?.split(" - ")[0],
     locationCreated: {
       "@type": "Place",
-      address: project.address,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: project.address,
+        addressLocality: "Варна",
+        addressCountry: "BG",
+      },
     },
     creator: {
       "@type": "Organization",
+      "@id": "https://www.abcdesign.bg/#official",
       name: "ABC Дизайн",
-      url: "https://www.abcdesign.bg",
     },
     isPartOf: {
       "@type": "CollectionPage",
+      "@id": `https://www.abcdesign.bg/projects/${category.slug}/#collection`,
       name: category.title,
       url: `https://www.abcdesign.bg/projects/${category.slug}`,
+    },
+    genre: category.title,
+    keywords: "BIM, Revit, Sustainable Design, Modern Architecture",
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `https://www.abcdesign.bg/projects/${category.slug}/${project.slug}`,
     },
   };
 

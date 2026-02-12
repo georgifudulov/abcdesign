@@ -45,6 +45,7 @@ export default async function CategoryPage({ params }) {
     description: `Реализирани проекти в категория ${category.title}`,
     hasPart: {
       "@type": "ItemList",
+      numberOfItems: category.allProjects.length,
       itemListElement: category.allProjects.map((project, index) => ({
         "@type": "ListItem",
         position: index + 1,
@@ -54,6 +55,16 @@ export default async function CategoryPage({ params }) {
           name: project.title,
           image: `https://www.abcdesign.bg/images/projects/${project.main}`,
           dateCreated: project.year?.split(" - ")[0],
+          headline: project.title,
+          creator: {
+            "@id": "https://www.abcdesign.bg/#official",
+          },
+          locationCreated: {
+            "@type": "Place",
+            name: project.location || "България",
+          },
+          genre: category.title,
+          mainEntityOfPage: `https://www.abcdesign.bg/projects/${category.slug}/${project.slug}`,
         },
       })),
     },
