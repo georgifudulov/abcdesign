@@ -7,19 +7,29 @@ import WhyUs from "@/components/WhyUs/WhyUs";
 import JsonLd from "@/components/JsonLd/JsonLd";
 
 export const metadata = {
-  title: "Услуги",
-  description: "Проектиране, Проучване и Консултации от ABC Дизайн, Варна.",
+  title: "Услуги – Архитектурно и BIM/Revit проектиране във Варна",
+  description:
+    "Проектиране, проучване, BIM (БИМ) внедряване и Revit (Ревит) консултации от ABC Дизайн и арх. Веселин Василев, Варна.",
 };
 
 export default function Services() {
   const servicesSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    serviceType: "Architectural Services",
+    serviceType: "Архитектурно проектиране, BIM (БИМ) координация и Revit (Ревит) консултации",
     provider: {
       "@type": "ProfessionalService",
       "@id": "https://www.abcdesign.bg/#official",
       name: "ABC Дизайн",
+      knowsAbout: [
+        "Архитектурно проектиране",
+        "Autodesk Revit",
+        "Ревит",
+        "BIM",
+        "БИМ",
+        "BIM координация",
+        "AutoCAD",
+      ],
       address: {
         "@type": "PostalAddress",
         addressLocality: "Варна",
@@ -52,7 +62,7 @@ export default function Services() {
         <p className={styles.maindesc}>
           Предлагаме цялостни архитектурни услуги – от първоначални проучвания и
           концептуално проектиране до консултации и внедряване на съвременни BIM
-          процеси. Работим с фокус върху функционалността, нормативната
+          процеси (БИМ и Ревит / Revit). Работим с фокус върху функционалността, нормативната
           съобразност и качествената реализация на всеки проект, съобразен с
           конкретните цели на инвеститора и спецификата на обекта.
         </p>
@@ -62,7 +72,7 @@ export default function Services() {
           <div className={styles.photocontainer}>
             <img
               src={element.image}
-              alt="service image"
+              alt={element.heading}
               className={styles.image}
             />
           </div>

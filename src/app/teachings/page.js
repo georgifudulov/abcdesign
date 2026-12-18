@@ -5,17 +5,22 @@ import Contact from "@/components/Contact/Contact";
 import JsonLd from "@/components/JsonLd/JsonLd";
 
 export const metadata = {
-  title: "Обуения",
+  title: "Обучения по Revit и BIM (Ревит / БИМ) във Варна",
   description:
-    "Цялостна индивидуална програма за обуения по Revit, AutoCAD, BIM 360, Autodesk Construction Cloud и много други. Фокус върху практически умения в реална проектантска среда.",
+    "Цялостна индивидуална програма за обучения във Варна по Autodesk Revit (Ревит), BIM (БИМ), AutoCAD, BIM 360 и Autodesk Construction Cloud с арх. Веселин Василев. Фокус върху практически умения в реална проектантска среда.",
 };
 
 export default function Teachings() {
   const teachingsSchema = {
     "@context": "https://schema.org",
     "@type": "Course",
-    name: "Индивидуална програма за обучения по BIM, CAD и Revit",
+    name: "Индивидуална програма за обучения по BIM, CAD и Revit във Варна",
     description: metadata.description,
+    instructor: {
+      "@type": "Person",
+      "@id": "https://www.abcdesign.bg/about/#veselin-vasilev",
+      name: "арх. Веселин Василев",
+    },
     provider: {
       "@type": "LocalBusiness",
       name: "ABC Дизайн",
@@ -24,10 +29,10 @@ export default function Teachings() {
     hasCourseInstance: {
       "@type": "CourseInstance",
       courseMode: ["Individual", "Onsite", "Online"],
-      description: "Практически насочено обучение в реална работна среда.",
+      description: "Практически насочено обучение по Revit (Ревит) и BIM (БИМ) в реална работна среда.",
       location: {
         "@type": "Place",
-        name: "Присъствено / Онлайн",
+        name: "Присъствено във Варна / Онлайн",
         address: {
           "@type": "PostalAddress",
           addressLocality: "Варна",
@@ -35,7 +40,22 @@ export default function Teachings() {
         },
       },
     },
-    coursePrerequisites: "Revit, AutoCAD, BIM 360, Autodesk Construction Cloud",
+    teaches: [
+      "Autodesk Revit",
+      "Ревит",
+      "BIM",
+      "БИМ",
+      "AutoCAD",
+      "BIM 360",
+      "Autodesk Construction Cloud",
+    ],
+    about: [
+      "Revit",
+      "Ревит",
+      "BIM",
+      "БИМ",
+      "Архитектурно проектиране",
+    ],
   };
 
   return (

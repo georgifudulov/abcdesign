@@ -15,9 +15,32 @@ export default function Home() {
     additionalType: "http://www.wikidata.org/entity/Q170658",
     "@id": "https://www.abcdesign.bg/#official",
     name: "ABC Дизайн",
+    description:
+      "Архитектурно и проектантско бюро във Варна, специализирано в жилищни и обществени сгради, BIM (БИМ) проектиране, Revit (Ревит) координация, консултации и обучения.",
     image: "https://www.abcdesign.bg/images/og-image.png",
     url: "https://www.abcdesign.bg",
     telephone: "+359888490761",
+    founder: {
+      "@type": "Person",
+      "@id": "https://www.abcdesign.bg/about/#veselin-vasilev",
+      name: "арх. Веселин Василев",
+    },
+    areaServed: [
+      { "@type": "City", name: "Варна" },
+      { "@type": "Country", name: "България" },
+    ],
+    knowsAbout: [
+      "Архитектурно проектиране",
+      "Autodesk Revit",
+      "Ревит",
+      "BIM",
+      "БИМ",
+      "БИМ проектиране",
+      "BIM координация",
+      "Обучения по Revit Варна",
+      "AutoCAD",
+      "Autodesk Construction Cloud",
+    ],
     address: {
       "@type": "PostalAddress",
       streetAddress: "16 ул. Славянска",

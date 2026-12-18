@@ -6,9 +6,9 @@ import WhyUs from "@/components/WhyUs/WhyUs";
 import JsonLd from "@/components/JsonLd/JsonLd";
 
 export const metadata = {
-  title: "За нас",
+  title: "За нас – арх. Веселин Василев (BIM и Revit специалист, Варна)",
   description:
-    "Науете повече за ABC Дизайн и архитект Веселин Василев, опит, подходи и история.",
+    "Научете повече за ABC Дизайн и арх. Веселин Василев – BIM (БИМ) специалист и Revit (Ревит) експерт във Варна с над 20 години опит в архитектурното проектиране.",
 };
 
 export default function About() {
@@ -21,17 +21,31 @@ export default function About() {
         url: "https://www.abcdesign.bg/about",
         name: "За нас | ABC Дизайн",
         description:
-          "Науете повече за ABC Дизайн и архитект Веселин Василев, опит, подходи и история.",
+          "Научете повече за ABC Дизайн и арх. Веселин Василев – BIM (БИМ) специалист и Revit (Ревит) експерт във Варна.",
       },
       {
         "@type": "Person",
+        "@id": "https://www.abcdesign.bg/about/#veselin-vasilev",
         name: "арх. Веселин Василев",
-        jobTitle: "Основател и Главен архитект",
+        jobTitle: "Основател, Главен архитект, Revit и BIM специалист",
         worksFor: {
           "@id": "https://www.abcdesign.bg/#official",
         },
-        description: "Архитект с над 20 години опит в проектирането.",
-        image: "https://www.yourstudio.bg/images/manager.png",
+        description:
+          "Архитект и BIM (БИМ) / Revit (Ревит) специалист във Варна с над 20 години опит в архитектурното проектиране, BIM координацията и професионалните обучения.",
+        knowsAbout: [
+          "Autodesk Revit",
+          "Ревит",
+          "BIM",
+          "БИМ",
+          "БИМ проектиране",
+          "BIM координация",
+          "Обучения по Revit Варна",
+          "AutoCAD",
+          "Autodesk Construction Cloud",
+          "Архитектурно проектиране",
+        ],
+        image: "https://www.abcdesign.bg/images/manager.png",
         sameAs: ["https://www.linkedin.com/in/veselin-vasilev-a2530638/"],
       },
     ],
@@ -43,7 +57,10 @@ export default function About() {
       <section className={styles.history}>
         <div className={styles.image}>
           <div className={styles.photocontainer}>
-            <img src="/images/manager.png" alt="ceo_photo" />
+            <img
+              src="/images/manager.png"
+              alt="арх. Веселин Василев – основател и BIM/Revit специалист, ABC Дизайн Варна"
+            />
           </div>
           <h2 className={styles.name}>Веселин Василев</h2>
           <p className={styles.rank}>Архитект и Главен изпълнителен директор</p>
@@ -83,7 +100,7 @@ export default function About() {
             ваканционни сгради. Между 2015 и 2016 г. работи като Revit архитект
             в Лондон, а след 2017 г. е архитект и BIM специалист в различни
             проектантски студиа, паралелно с водене на квалификационни курсове
-            по Revit и BIM.
+            по Revit и BIM (Ревит и БИМ).
           </p>
           <MainButton
             href="/services"
