@@ -48,6 +48,8 @@ export default function Teachings() {
       "AutoCAD",
       "BIM 360",
       "Autodesk Construction Cloud",
+      "Bexel Manager",
+      "Navisworks",
     ],
     about: [
       "Revit",

@@ -9,7 +9,7 @@ export default function LearnWhat() {
       <h2 className={styles.heading}>Какво преподаваме?</h2>
       <p className={styles.maindesc}>
         Обученията се провеждат в удобно за вас време по индивидуална програма и
-        с продължителност отговаряща на конкретните нужди и нивото на
+        с продължителност, отговаряща на конкретните нужди и нивото на
         участниците.
       </p>
       <ul role="list" className={styles.grid}>

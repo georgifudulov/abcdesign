@@ -7,8 +7,9 @@ import { faArrowUp } from "@fortawesome/free-solid-svg-icons";
 import JsonLd from "@/components/JsonLd/JsonLd";
 
 export const metadata = {
-  title: "Проекти",
-  description: "Категории проекти реализирани от АBC Дизайн.",
+  title: "Проекти – Архитектурно и BIM проектиране във Варна",
+  description:
+    "Категории архитектурни и BIM (БИМ) проекти, реализирани от ABC Дизайн във Варна.",
 };
 
 export default function ProjectsPage() {
@@ -47,7 +48,7 @@ export default function ProjectsPage() {
             <Link href={`/projects/${project.slug}`} className={styles.card}>
               <img
                 src={`/images/projects/${project.image}`}
-                alt={`${project.title} image`}
+                alt={`${project.title} – ABC Дизайн Варна`}
                 className={styles.image}
                 draggable="false"
               />

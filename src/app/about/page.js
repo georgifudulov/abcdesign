@@ -43,7 +43,24 @@ export default function About() {
           "Обучения по Revit Варна",
           "AutoCAD",
           "Autodesk Construction Cloud",
+          "Bexel Manager",
+          "Navisworks",
           "Архитектурно проектиране",
+        ],
+        alumniOf: {
+          "@type": "CollegeOrUniversity",
+          name: "УАСГ – София (Университет по архитектура, строителство и геодезия)",
+        },
+        affiliation: [
+          {
+            "@type": "CollegeOrUniversity",
+            name: "ВСУ „Черноризец Храбър“ (VFU)",
+            url: "https://www.vfu.bg",
+          },
+          {
+            "@type": "Organization",
+            name: "Европейски цифров иновационен хъб (ЕЦИХ / EDIH)",
+          },
         ],
         image: "https://www.abcdesign.bg/images/manager.png",
         sameAs: ["https://www.linkedin.com/in/veselin-vasilev-a2530638/"],
@@ -68,7 +85,7 @@ export default function About() {
         <div className={styles.text}>
           <h1 className={styles.heading}>Нашата История</h1>
           <p className={styles.desc}>
-            АВС - Дизайн ЕООД е проектантско бюро основано в гр. Варна през 2004
+            АВС - Дизайн ЕООД е проектантско бюро, основано в гр. Варна през 2004
             г. от архитект Веселин Василев. Фирмата работи основно в областта на
             индивидуалните и многофамилни жилищни сгради. Наред с това, сред
             реализациите са и редица семейни хотели, търговски сгради,

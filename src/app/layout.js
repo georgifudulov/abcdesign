@@ -28,6 +28,26 @@ export const metadata = {
   description:
     "Проектантско бюро ABC Дизайн във Варна (арх. Веселин Василев) – архитектурно и BIM (БИМ) проектиране с Revit (Ревит), жилищни сгради, консултации и обучения.",
 
+  alternates: {
+    canonical: "./",
+  },
+
+  keywords: [
+    "Revit",
+    "Ревит",
+    "BIM",
+    "БИМ",
+    "Варна",
+    "арх. Веселин Василев",
+    "ABC Дизайн",
+    "архитектурно проектиране Варна",
+    "обучения по Revit Варна",
+    "BIM консултации",
+    "AutoCAD",
+    "Bexel Manager",
+    "Navisworks",
+  ],
+
   openGraph: {
     type: "website",
     siteName: "ABC Дизайн",
