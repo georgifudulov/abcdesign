@@ -32,6 +32,7 @@ export default function Featured() {
               alt={project.title}
               className={styles.image}
               fill
+              sizes="(max-width: 850px) 100vw, (max-width: 1200px) 50vw, 45vw"
             />
             <div className={styles.projecticon}>
               <FontAwesomeIcon icon={faArrowUp} />

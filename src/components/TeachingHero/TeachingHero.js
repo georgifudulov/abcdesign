@@ -1,5 +1,6 @@
 import styles from "./TeachingHero.module.css";
 import Image from "next/image";
+import MainButton from "../MainButton/MainButton";
 
 export default function TeachingHero() {
   return (
@@ -11,6 +12,14 @@ export default function TeachingHero() {
           (Ревит и БИМ), предназначен да ви помогне да получите мечтаната си
           позиция в Архитектурния бранш.
         </p>
+        <div style={{ marginTop: "1.25rem" }}>
+          <MainButton
+            href="#contact"
+            text="Заявете обучение"
+            showArrow={true}
+            asLink={true}
+          />
+        </div>
       </div>
       <div className={styles.imagecont}>
         <Image
@@ -18,6 +27,8 @@ export default function TeachingHero() {
           alt="Обучения по Revit и BIM (Ревит и БИМ) – ABC Дизайн"
           src="/images/teachings_hero.jpg"
           fill
+          priority
+          sizes="(max-width: 900px) 100vw, 50vw"
         />
       </div>
     </section>

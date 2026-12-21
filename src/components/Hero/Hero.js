@@ -3,6 +3,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowDown } from "@fortawesome/free-solid-svg-icons";
 import Facepile from "../Facepile/Facepile";
 import Image from "next/image";
+import MainButton from "../MainButton/MainButton";
 
 export default function Hero() {
   return (
@@ -21,9 +22,23 @@ export default function Hero() {
         <p className={styles.description}>
           Винаги сме се опитвали да имаме индивидуален подход към клиентите си.
           Да усетим техните желания и да им дадем това, от което имат нужда.
-          Надяваме се, че в повечето случаи успяваме.
+          Съчетаваме над 20 години архитектурен опит със съвременни BIM и Revit
+          технологии за проекти в България и чужбина.
         </p>
-        <p className={styles.description}>Очакваме ви!</p>
+        <div className={styles.ctaRow}>
+          <MainButton
+            href="#contact"
+            text="Поискай консултация"
+            showArrow={true}
+            asLink={true}
+          />
+          <MainButton
+            href="/services"
+            text="BIM & Revit услуги"
+            showArrow={true}
+            asLink={true}
+          />
+        </div>
         <div className={styles.scroll}>
           <div className={styles.icon}>
             <FontAwesomeIcon icon={faArrowDown} />
@@ -38,7 +53,9 @@ export default function Hero() {
         <Image
           src="/images/main_photo.png"
           fill
-          alt="банер снимка"
+          priority
+          sizes="(max-width: 800px) 320px, 500px"
+          alt="Архитектурно и BIM проектиране – ABC Дизайн"
           className={styles.image}
         />
       </div>

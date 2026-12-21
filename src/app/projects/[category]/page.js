@@ -38,6 +38,14 @@ export default async function CategoryPage({ params }) {
     notFound();
   }
 
+  const getMaxYear = (y) => {
+    const matches = (y || "").match(/\d{4}/g);
+    return matches ? Math.max(...matches.map(Number)) : 0;
+  };
+  const sortedProjects = [...category.allProjects].sort(
+    (a, b) => getMaxYear(b.year) - getMaxYear(a.year),
+  );
+
   const categorySchema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -45,8 +53,8 @@ export default async function CategoryPage({ params }) {
     description: `Реализирани проекти в категория ${category.title}`,
     mainEntity: {
       "@type": "ItemList",
-      numberOfItems: category.allProjects.length,
-      itemListElement: category.allProjects.map((project, index) => ({
+      numberOfItems: sortedProjects.length,
+      itemListElement: sortedProjects.map((project, index) => ({
         "@type": "ListItem",
         position: index + 1,
         url: `https://www.abcdesign.bg/projects/${category.slug}/${project.slug}`,
@@ -103,7 +111,7 @@ export default async function CategoryPage({ params }) {
         />
       </div>
       <ul role="list" className={styles.list}>
-        {category.allProjects.map((data) => (
+        {sortedProjects.map((data) => (
           <li key={data.id} className={styles.li}>
             <Link
               href={`/projects/${resolvedParams.category}/${data.slug}`}

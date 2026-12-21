@@ -52,6 +52,13 @@
   font-size: 1.2rem;
 }
 
+.ctaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
 .scroll {
   position: absolute;
   transform: translate(-50%, 0);

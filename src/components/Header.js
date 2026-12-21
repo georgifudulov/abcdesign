@@ -19,6 +19,9 @@ export default function Header() {
           <Link href="/projects">Проекти</Link>
           <Link href="/teachings">Обучения</Link>
           <Link href="/about">За нас</Link>
+          <a className="mobile-contact-btn" href="tel:+359888490761">
+            📞 +359 888 490 761
+          </a>
         </nav>
         <a className="contact-btn" href="tel:+359888490761">
           <button className="contact">+359 888 490 761</button>
@@ -43,6 +46,9 @@ export default function Header() {
           <Link href="/projects">Проекти</Link>
           <Link href="/teachings">Обучения</Link>
           <Link href="/about">За нас</Link>
+          <a className="mobile-contact-btn" href="tel:+359888490761">
+            📞 +359 888 490 761
+          </a>
         </nav>
       </header>
     </>

@@ -3,7 +3,7 @@ import "@/styles/footer.css";
 import Logo from "./Logo/Logo";
 import GF from "./GF/GF";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faFacebook } from "@fortawesome/free-brands-svg-icons";
+import { faFacebook, faLinkedin } from "@fortawesome/free-brands-svg-icons";
 import { faPhone, faEnvelope } from "@fortawesome/free-solid-svg-icons";
 
 export default function Footer() {
@@ -13,7 +13,7 @@ export default function Footer() {
         <div className="topleft">
           <Logo id="footerlogo" />
           <p className="footerdescription">
-            Архитектура с ясна идея и смисъл. Проекти създадени за реалния
+            Архитектура с ясна идея и смисъл. Проекти, създадени за реалния
             живот.
           </p>
           <div className="socialmedia">
@@ -25,6 +25,15 @@ export default function Footer() {
               aria-label="Facebook"
             >
               <FontAwesomeIcon icon={faFacebook} />
+            </a>
+            <a
+              href="https://www.linkedin.com/in/veselin-vasilev-a2530638/"
+              className="socialicon"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+            >
+              <FontAwesomeIcon icon={faLinkedin} />
             </a>
           </div>
         </div>
@@ -64,7 +73,7 @@ export default function Footer() {
       </div>
       <div className="bottomfooter">
         <GF />
-        <span>Всички права запазени &copy;</span>
+        <span>&copy; 2026 ABC Дизайн. Всички права запазени.</span>
       </div>
     </footer>
   );

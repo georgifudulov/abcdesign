@@ -9,8 +9,9 @@ export default function Facepile() {
         <div className={styles.imagecont} key={face.id}>
           <Image
             src={face.image}
-            alt="facepile image"
+            alt="Доволен клиент на ABC Дизайн"
             fill
+            sizes="48px"
             className={styles.image}
             draggable={false}
           />

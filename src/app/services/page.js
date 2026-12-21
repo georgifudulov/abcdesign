@@ -5,6 +5,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCircle } from "@fortawesome/free-solid-svg-icons";
 import WhyUs from "@/components/WhyUs/WhyUs";
 import JsonLd from "@/components/JsonLd/JsonLd";
+import MainButton from "@/components/MainButton/MainButton";
 
 export const metadata = {
   title: "Услуги – Архитектурно и BIM/Revit проектиране и BIM Услуги",
@@ -76,6 +77,14 @@ export default function Services() {
           съобразност и качествената реализация на всеки проект, съобразен с
           конкретните цели на инвеститора и спецификата на обекта.
         </p>
+        <div style={{ marginTop: "1.25rem" }}>
+          <MainButton
+            href="#contact"
+            text="Заявете консултация"
+            showArrow={true}
+            asLink={true}
+          />
+        </div>
       </section>
       {allServices.map((element) => (
         <section className={styles.mainsection} key={element.id}>

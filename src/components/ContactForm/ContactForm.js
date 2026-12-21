@@ -10,6 +10,7 @@ export default function ContactForm() {
     name: "",
     email: "",
     phone: "",
+    serviceType: "Архитектурно проектиране",
     topic: "",
     message: "",
   });
@@ -28,11 +29,21 @@ export default function ContactForm() {
     e.preventDefault();
     setStatus({ message: "Изпращане...", type: "info" });
 
+    const payload = {
+      name: formData.name,
+      email: formData.email,
+      phone: formData.phone,
+      topic: formData.topic
+        ? `[${formData.serviceType}] ${formData.topic}`
+        : formData.serviceType,
+      message: formData.message,
+    };
+
     emailjs
       .send(
         process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID,
         process.env.NEXT_PUBLIC_EMAILJS_CONTACT_TEMPLATE_ID,
-        formData,
+        payload,
         process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_ID,
       )
       .then(() => {
@@ -40,7 +51,14 @@ export default function ContactForm() {
           message: "Успешно изпращане!",
           type: "success",
         });
-        setFormData({ name: "", email: "", phone: "", topic: "", message: "" });
+        setFormData({
+          name: "",
+          email: "",
+          phone: "",
+          serviceType: "Архитектурно проектиране",
+          topic: "",
+          message: "",
+        });
       })
       .catch((err) => {
         console.error(err);
@@ -55,7 +73,7 @@ export default function ContactForm() {
     <form onSubmit={handleSubmit} className={styles.form}>
       <div className={styles.inputgroup}>
         <label htmlFor="name" className={styles.label}>
-          Имена
+          Имена *
         </label>
         <input
           type="text"
@@ -80,12 +98,12 @@ export default function ContactForm() {
             value={formData.phone}
             onChange={handleChange}
             className={styles.input}
-            placeholder="+359123456789"
+            placeholder="+359888123456"
           />
         </div>
         <div className={styles.inputgroup}>
           <label htmlFor="email" className={styles.label}>
-            Имейл
+            Имейл *
           </label>
           <input
             type="email"
@@ -100,6 +118,24 @@ export default function ContactForm() {
         </div>
       </div>
       <div className={styles.inputgroup}>
+        <label htmlFor="serviceType" className={styles.label}>
+          Вид запитване
+        </label>
+        <select
+          id="serviceType"
+          name="serviceType"
+          value={formData.serviceType}
+          onChange={handleChange}
+          className={styles.input}
+        >
+          <option value="Архитектурно проектиране">Архитектурно проектиране</option>
+          <option value="BIM Услуги / Revit координация">BIM Услуги / Revit координация</option>
+          <option value="Обучения по Revit и BIM">Обучения по Revit и BIM</option>
+          <option value="Проучване / Консултация">Проучване / Консултация</option>
+          <option value="Друго">Друго</option>
+        </select>
+      </div>
+      <div className={styles.inputgroup}>
         <label htmlFor="topic" className={styles.label}>
           Заглавие
         </label>
@@ -110,12 +146,12 @@ export default function ContactForm() {
           value={formData.topic}
           onChange={handleChange}
           className={styles.input}
-          placeholder="Интериорен Дизайн на Къща"
+          placeholder="Интериорен дизайн / BIM модел / Обучение"
         />
       </div>
       <div className={styles.inputgroup}>
         <label htmlFor="message" className={styles.label}>
-          Детайли
+          Детайли *
         </label>
         <textarea
           id="message"

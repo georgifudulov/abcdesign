@@ -6,7 +6,7 @@ export default function Stats() {
     <section className={styles.section} id="stats">
       <p className={styles.header}>Нашата Статистика</p>
       <h2 className={styles.heading}>
-        Нашите постижения и опит отразяват ангажиментът ни към качество,
+        Нашите постижения и опит отразяват ангажимента ни към качество,
         безопасност и удовлетвореност на клиентите
       </h2>
       <div className={styles.stats}>
