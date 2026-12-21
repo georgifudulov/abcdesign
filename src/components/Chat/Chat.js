@@ -4,9 +4,14 @@ import styles from "./Chat.module.css";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faPaperPlane } from "@fortawesome/free-solid-svg-icons";
 
+const INITIAL_GREETING =
+  "Здравейте! Аз съм Андреа, виртуалният консултант на ABC Дизайн. С какво мога да ви помогна – архитектурен проект, BIM/Revit услуги или обучение?";
+
 export default function Chat({ isOpen }) {
   const [prompt, setPrompt] = useState("");
-  const [messages, setMessages] = useState([]); // This stores { role, text }
+  const [messages, setMessages] = useState([
+    { role: "model", text: INITIAL_GREETING },
+  ]);
   const [loading, setLoading] = useState(false);
 
   const inlineCss = {
@@ -26,48 +31,13 @@ export default function Chat({ isOpen }) {
     },
   };
 
-  useEffect(() => {
-    if (isOpen && messages.length === 0) {
-      sendInitialGreeting();
-    }
-  }, [isOpen]);
-
-  const sendInitialGreeting = async () => {
-    setLoading(true);
-    try {
-      const response = await fetch("/api/chat", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          message:
-            "Здравей! Представи се накратко и ме попитай какъв проект планирам.",
-          history: [],
-        }),
-      });
-
-      const data = await response.json();
-      setMessages([{ role: "model", text: data.text }]);
-    } catch (error) {
-      console.error("Initial greet error:", error);
-      setMessages((prev) => [
-        ...prev,
-        {
-          role: "model",
-          text: "Съжалявам, възникна грешка. Моля опитайте отново.",
-        },
-      ]);
-    } finally {
-      setLoading(false);
-    }
-  };
-
   const scrollRef = useRef(null);
 
   useEffect(() => {
     if (scrollRef.current) {
       scrollRef.current.scrollTop = scrollRef.current.scrollHeight;
     }
-  }, [messages]);
+  }, [messages, isOpen]);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -108,9 +78,8 @@ export default function Chat({ isOpen }) {
       if (!response.ok) throw new Error("Network response was not OK");
 
       const data = await response.json();
+      if (!data?.text) throw new Error("Empty model response");
 
-      // 4. Use functional update to ensure we don't overwrite
-      // messages if the user somehow sent another one.
       const botMessage = { role: "model", text: data.text };
       setMessages((prev) => [...prev, botMessage]);
     } catch (error) {
@@ -119,7 +88,7 @@ export default function Chat({ isOpen }) {
         ...prev,
         {
           role: "model",
-          text: "Съжалявам, възникна грешка. Моля опитайте отново.",
+          text: "В момента виртуалният асистент е временно недостъпен. Можете да се свържете директно с нас на +359 888 490 761 или чрез формата за контакт по-долу.",
         },
       ]);
     } finally {
