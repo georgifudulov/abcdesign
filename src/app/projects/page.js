@@ -7,9 +7,9 @@ import { faArrowUp } from "@fortawesome/free-solid-svg-icons";
 import JsonLd from "@/components/JsonLd/JsonLd";
 
 export const metadata = {
-  title: "Проекти – Архитектурно и BIM проектиране във Варна",
+  title: "Проекти – Архитектурно и BIM проектиране",
   description:
-    "Категории архитектурни и BIM (БИМ) проекти, реализирани от ABC Дизайн във Варна.",
+    "Категории архитектурни и BIM (БИМ) проекти, реализирани от ABC Дизайн в България и Варна.",
 };
 
 export default function ProjectsPage() {

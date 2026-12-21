@@ -21,12 +21,12 @@ export const metadata = {
   metadataBase: new URL("https://www.abcdesign.bg"),
 
   title: {
-    default: "ABC Дизайн – Архитектурно и BIM (БИМ) проектиране с Revit (Ревит) във Варна",
+    default: "ABC Дизайн – Архитектурно и BIM (БИМ) проектиране с Revit (Ревит) | България и международно",
     template: "%s | ABC Дизайн",
   },
 
   description:
-    "Проектантско бюро ABC Дизайн във Варна (арх. Веселин Василев) – архитектурно и BIM (БИМ) проектиране с Revit (Ревит), жилищни сгради, консултации и обучения.",
+    "Архитектурно и BIM (БИМ) бюро ABC Дизайн (арх. Веселин Василев) – проектиране, BIM координация и обучения по Autodesk Revit (Ревит) в България и международно (базирани във Варна).",
 
   alternates: {
     canonical: "./",
@@ -35,25 +35,40 @@ export const metadata = {
   keywords: [
     "Revit",
     "Ревит",
+    "Autodesk Revit",
     "BIM",
     "БИМ",
-    "Варна",
-    "арх. Веселин Василев",
-    "ABC Дизайн",
-    "архитектурно проектиране Варна",
-    "обучения по Revit Варна",
-    "BIM консултации",
+    "Architectural Design",
+    "Архитектурно проектиране",
+    "BIM Modeling",
+    "БИМ моделиране",
+    "BIM Coordination",
+    "BIM координация",
+    "Clash Detection",
+    "BIM Consulting",
+    "BIM консултации и внедряване",
+    "Revit Training",
+    "Обучения по Revit",
+    "Revit Families",
+    "Dynamo",
+    "Building Energy Modeling",
+    "BEM",
     "AutoCAD",
     "Bexel Manager",
     "Navisworks",
+    "Autodesk Construction Cloud",
+    "арх. Веселин Василев",
+    "ABC Дизайн",
+    "Варна",
+    "България",
   ],
 
   openGraph: {
     type: "website",
     siteName: "ABC Дизайн",
-    title: "ABC Дизайн – Архитектурно и BIM (БИМ) проектиране с Revit (Ревит) във Варна",
+    title: "ABC Дизайн – Архитектурно и BIM (БИМ) проектиране с Revit (Ревит) | България и международно",
     description:
-      "Проектантско бюро във Варна (арх. Веселин Василев), специализирано в жилищна архитектура, BIM (БИМ) проектиране и обучения по Revit (Ревит).",
+      "Архитектурно и BIM бюро ABC Дизайн (арх. Веселин Василев) – проектиране, BIM (БИМ) координация, консултации и обучения по Revit (Ревит) в България и чужбина.",
     images: [
       {
         url: "/images/og-image.png",

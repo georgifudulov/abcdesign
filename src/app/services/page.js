@@ -7,28 +7,37 @@ import WhyUs from "@/components/WhyUs/WhyUs";
 import JsonLd from "@/components/JsonLd/JsonLd";
 
 export const metadata = {
-  title: "Услуги – Архитектурно и BIM/Revit проектиране във Варна",
+  title: "Услуги – Архитектурно и BIM/Revit проектиране и BIM Услуги",
   description:
-    "Проектиране, проучване, BIM (БИМ) внедряване и Revit (Ревит) консултации от ABC Дизайн и арх. Веселин Василев, Варна.",
+    "Проектиране, проучване, BIM Услуги (БИМ моделиране, координация, Clash Detection) и Revit (Ревит) консултации от ABC Дизайн и арх. Веселин Василев за България и международни проекти.",
 };
 
 export default function Services() {
   const servicesSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    serviceType: "Архитектурно проектиране, BIM (БИМ) координация и Revit (Ревит) консултации",
+    serviceType: "Архитектурно проектиране, BIM Услуги, BIM координация и Revit консултации / Architectural Design & BIM Services",
     provider: {
       "@type": "ProfessionalService",
       "@id": "https://www.abcdesign.bg/#official",
       name: "ABC Дизайн",
       knowsAbout: [
         "Архитектурно проектиране",
+        "Architectural Design",
+        "BIM Услуги",
+        "BIM Services",
+        "BIM Modeling",
+        "BIM Coordination & Clash Detection",
         "Autodesk Revit",
         "Ревит",
         "BIM",
         "БИМ",
-        "BIM координация",
+        "Dynamo",
+        "Building Energy Modeling (BEM)",
         "AutoCAD",
+        "Navisworks",
+        "Bexel Manager",
+        "Autodesk Construction Cloud",
       ],
       address: {
         "@type": "PostalAddress",
@@ -36,10 +45,11 @@ export default function Services() {
         addressCountry: "BG",
       },
     },
-    areaServed: {
-      "@type": "City",
-      name: "Варна",
-    },
+    areaServed: [
+      { "@type": "Country", name: "България" },
+      { "@type": "City", name: "Варна" },
+      { "@type": "Place", name: "Европа / Международно" },
+    ],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Архитектурни и консултантски услуги",

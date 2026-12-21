@@ -5,16 +5,16 @@ import Contact from "@/components/Contact/Contact";
 import JsonLd from "@/components/JsonLd/JsonLd";
 
 export const metadata = {
-  title: "Обучения по Revit и BIM (Ревит / БИМ) във Варна",
+  title: "Обучения по Revit и BIM (Ревит / БИМ) – присъствено и онлайн",
   description:
-    "Цялостна индивидуална програма за обучения във Варна по Autodesk Revit (Ревит), BIM (БИМ), AutoCAD, BIM 360 и Autodesk Construction Cloud с арх. Веселин Василев. Фокус върху практически умения в реална проектантска среда.",
+    "Цялостна индивидуална и корпоративна програма за обучения (присъствено във Варна и онлайн за цяла България и чужбина) по Autodesk Revit (Ревит), BIM (БИМ), Dynamo, AutoCAD, BIM 360, Autodesk Construction Cloud, Navisworks и Bexel Manager с арх. Веселин Василев.",
 };
 
 export default function Teachings() {
   const teachingsSchema = {
     "@context": "https://schema.org",
     "@type": "Course",
-    name: "Индивидуална програма за обучения по BIM, CAD и Revit във Варна",
+    name: "Индивидуална и корпоративна програма за обучения по BIM, CAD и Revit (присъствено и онлайн)",
     description: metadata.description,
     instructor: {
       "@type": "Person",
@@ -29,10 +29,10 @@ export default function Teachings() {
     hasCourseInstance: {
       "@type": "CourseInstance",
       courseMode: ["Individual", "Onsite", "Online"],
-      description: "Практически насочено обучение по Revit (Ревит) и BIM (БИМ) в реална работна среда.",
+      description: "Практически насочено обучение по Revit (Ревит) и BIM (БИМ) в реална работна среда – присъствено и онлайн.",
       location: {
         "@type": "Place",
-        name: "Присъствено във Варна / Онлайн",
+        name: "Онлайн (България и международно) / Присъствено във Варна",
         address: {
           "@type": "PostalAddress",
           addressLocality: "Варна",
@@ -43,8 +43,13 @@ export default function Teachings() {
     teaches: [
       "Autodesk Revit",
       "Ревит",
+      "Revit Training",
       "BIM",
       "БИМ",
+      "BIM Modeling",
+      "BIM Coordination",
+      "Dynamo",
+      "Building Energy Modeling (BEM)",
       "AutoCAD",
       "BIM 360",
       "Autodesk Construction Cloud",
@@ -56,7 +61,9 @@ export default function Teachings() {
       "Ревит",
       "BIM",
       "БИМ",
+      "BIM Consulting",
       "Архитектурно проектиране",
+      "Architectural Design",
     ],
   };
 

@@ -6,9 +6,9 @@ import WhyUs from "@/components/WhyUs/WhyUs";
 import JsonLd from "@/components/JsonLd/JsonLd";
 
 export const metadata = {
-  title: "За нас – арх. Веселин Василев (BIM и Revit специалист, Варна)",
+  title: "За нас – арх. Веселин Василев (BIM и Revit специалист)",
   description:
-    "Научете повече за ABC Дизайн и арх. Веселин Василев – BIM (БИМ) специалист и Revit (Ревит) експерт във Варна с над 20 години опит в архитектурното проектиране.",
+    "Научете повече за ABC Дизайн и арх. Веселин Василев – архитект, BIM (БИМ) специалист и Revit (Ревит) експерт с над 20 години опит в архитектурното и BIM проектиране, консултации и обучения в България и чужбина (базирани във Варна).",
 };
 
 export default function About() {
@@ -21,31 +21,40 @@ export default function About() {
         url: "https://www.abcdesign.bg/about",
         name: "За нас | ABC Дизайн",
         description:
-          "Научете повече за ABC Дизайн и арх. Веселин Василев – BIM (БИМ) специалист и Revit (Ревит) експерт във Варна.",
+          "Научете повече за ABC Дизайн и арх. Веселин Василев – BIM (БИМ) специалист и Revit (Ревит) експерт за България и международни проекти.",
       },
       {
         "@type": "Person",
         "@id": "https://www.abcdesign.bg/about/#veselin-vasilev",
         name: "арх. Веселин Василев",
-        jobTitle: "Основател, Главен архитект, Revit и BIM специалист",
+        jobTitle: "Основател, Главен архитект, Revit и BIM специалист / Founder & Lead BIM Architect",
         worksFor: {
           "@id": "https://www.abcdesign.bg/#official",
         },
         description:
-          "Архитект и BIM (БИМ) / Revit (Ревит) специалист във Варна с над 20 години опит в архитектурното проектиране, BIM координацията и професионалните обучения.",
+          "Архитект и BIM (БИМ) / Revit (Ревит) специалист с над 20 години опит в архитектурното проектиране, BIM координацията, внедряването и професионалните обучения в България и международно.",
         knowsAbout: [
+          "Архитектурно проектиране",
+          "Architectural Design",
           "Autodesk Revit",
           "Ревит",
           "BIM",
           "БИМ",
-          "БИМ проектиране",
+          "BIM проектиране и моделиране",
+          "BIM Modeling",
           "BIM координация",
-          "Обучения по Revit Варна",
+          "BIM Coordination & Clash Detection",
+          "BIM консултации и внедряване",
+          "BIM Consulting & Implementation",
+          "Revit Families & Templates",
+          "Dynamo",
+          "Building Energy Modeling (BEM)",
+          "Обучения по Revit и BIM",
+          "Revit Training",
           "AutoCAD",
           "Autodesk Construction Cloud",
           "Bexel Manager",
           "Navisworks",
-          "Архитектурно проектиране",
         ],
         alumniOf: {
           "@type": "CollegeOrUniversity",
@@ -59,11 +68,58 @@ export default function About() {
           },
           {
             "@type": "Organization",
-            name: "Европейски цифров иновационен хъб (ЕЦИХ / EDIH)",
+            name: "Европейски цифров иновационен хъб в сектор строителство (ЕЦИХ / EDIH)",
+            url: "https://www.edih-construction.bg",
           },
         ],
         image: "https://www.abcdesign.bg/images/manager.png",
-        sameAs: ["https://www.linkedin.com/in/veselin-vasilev-a2530638/"],
+        sameAs: [
+          "https://www.linkedin.com/in/veselin-vasilev-a2530638/",
+          "https://architecturalspies.com/staff.php",
+          "https://www.researchgate.net/publication/358487977_Building_energy_modeling_BEM_of_cultural_heritage_Case_study_28_Dragoman_St_Varna_Bulgaria",
+        ],
+        subjectOf: [
+          {
+            "@type": "CreativeWork",
+            name: "Научни конференции ArCivE – ВСУ „Черноризец Храбър“",
+            url: "https://events.vfu.bg/arcive/",
+          },
+          {
+            "@type": "ScholarlyArticle",
+            name: "Proceedings ArCivE 2025 – ВСУ „Черноризец Храбър“",
+            url: "https://events.vfu.bg/arcive/files/2025/Proceedings%20ArCivE%202025.pdf",
+          },
+          {
+            "@type": "ScholarlyArticle",
+            name: "Revit and Dynamo – КАБ (Камара на архитектите в България)",
+            url: "https://kab.bg/core/wp-content/uploads/2024/04/Revit-And-Dynamo-PPP.pdf",
+          },
+          {
+            "@type": "ScholarlyArticle",
+            name: "Публикация в Известия на СУБ – Варна (7382)",
+            url: "https://journals.mu-varna.bg/index.php/isuvknv/article/view/7382",
+          },
+          {
+            "@type": "ScholarlyArticle",
+            name: "Публикация в Известия на СУБ – Варна (7383)",
+            url: "https://journals.mu-varna.bg/index.php/isuvknv/article/view/7383",
+          },
+          {
+            "@type": "ScholarlyArticle",
+            name: "Сборник КНВ 2020 – Съюз на учените – Варна",
+            url: "https://su-varna.org/izdanij/2020/KNV_2020.pdf",
+          },
+          {
+            "@type": "Course",
+            name: "BIM с Autodesk Revit – Ниво 1 (ЕЦИХ в сектор строителство)",
+            url: "https://www.edih-construction.bg/etn/bim-c-autodesk-revit-nivo-1",
+          },
+          {
+            "@type": "Course",
+            name: "BIM с Autodesk Revit – Ниво 2: Курс за архитекти проектанти (ЕЦИХ)",
+            url: "https://www.edih-construction.bg/etn/bim-c-autodesk-revit-nivo-2-kurs-za-arhitekti-proektanti",
+          },
+        ],
       },
     ],
   };
@@ -85,7 +141,7 @@ export default function About() {
         <div className={styles.text}>
           <h1 className={styles.heading}>Нашата История</h1>
           <p className={styles.desc}>
-            АВС - Дизайн ЕООД е проектантско бюро, основано в гр. Варна през 2004
+            АВС - Дизайн ЕООД е проектантско бюро, основано в гр. Варна през 2006
             г. от архитект Веселин Василев. Фирмата работи основно в областта на
             индивидуалните и многофамилни жилищни сгради. Наред с това, сред
             реализациите са и редица семейни хотели, търговски сгради,
