@@ -3,6 +3,9 @@ import LearnHow from "@/components/LearnHow/LearnHow";
 import LearnWhat from "@/components/LearnWhat/LearnWhat";
 import Contact from "@/components/Contact/Contact";
 import JsonLd from "@/components/JsonLd/JsonLd";
+import CourseDetails from "@/components/CourseDetails/CourseDetails";
+import Faq from "@/components/Faq/Faq";
+import { teachingsFaq } from "@/data/faq";
 
 export const metadata = {
   title: "Обучения по Revit и BIM (Ревит / БИМ) – присъствено и онлайн",
@@ -73,6 +76,8 @@ export default function Teachings() {
       <TeachingHero />
       <LearnWhat />
       <LearnHow />
+      <CourseDetails />
+      <Faq items={teachingsFaq} heading="Често задавани въпроси за обученията" />
       <Contact />
     </>
   );

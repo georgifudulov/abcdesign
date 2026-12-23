@@ -1,0 +1,172 @@
+.wrapper {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 7.5rem 1.5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+
+.hero {
+  background: linear-gradient(135deg, #1f2937 0%, #0f172a 100%);
+  color: #f8fafc;
+  border-radius: 1.5rem;
+  padding: 3.25rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.badge {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #e2e8f0;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  max-width: 820px;
+}
+
+.subtitle {
+  color: #cbd5e1;
+  font-size: 1.06rem;
+  line-height: 1.6;
+  max-width: 780px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.primaryBtn {
+  background-color: #ffffff;
+  color: #111827;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.78rem 1.4rem;
+  border-radius: 999px;
+  transition: opacity 200ms ease, transform 200ms ease;
+}
+
+.primaryBtn:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.secondaryBtn {
+  background-color: transparent;
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 0.78rem 1.4rem;
+  border-radius: 999px;
+  transition: background-color 200ms ease, border-color 200ms ease;
+}
+
+.secondaryBtn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: #ffffff;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.sectionHeading {
+  color: #1f2937;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.card,
+.credCard {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.cardTitle {
+  color: #1f2937;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.cardDesc {
+  color: #475569;
+  font-size: 0.96rem;
+  line-height: 1.55;
+}
+
+.contactBox {
+  background-color: #1f2937;
+  color: #f8fafc;
+  border-radius: 1.5rem;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contactTitle {
+  font-size: 1.85rem;
+  font-weight: 600;
+}
+
+.contactText {
+  color: #cbd5e1;
+  font-size: 1rem;
+  line-height: 1.55;
+  max-width: 680px;
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    padding: 6rem 1rem 3rem;
+    gap: 2.5rem;
+  }
+
+  .hero {
+    padding: 2rem 1.35rem;
+  }
+
+  .title {
+    font-size: 1.75rem;
+  }
+
+  .sectionHeading {
+    font-size: 1.55rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contactBox {
+    padding: 1.75rem 1.35rem;
+  }
+}

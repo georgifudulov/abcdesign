@@ -7,6 +7,7 @@ import Contact from "@/components/Contact/Contact";
 import ProjectsMap from "@/components/ProjectsMap/ProjectsMap";
 import SocialMedia from "@/components/SocialMedia/SocialMedia";
 import JsonLd from "@/components/JsonLd/JsonLd";
+import CredentialsBar from "@/components/CredentialsBar/CredentialsBar";
 
 export default function Home() {
   const homeSchema = {
@@ -80,6 +81,7 @@ export default function Home() {
       <Featured />
       <Info />
       <Stats />
+      <CredentialsBar />
       <ProjectsMap />
       <Contact />
     </>

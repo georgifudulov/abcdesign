@@ -4,6 +4,7 @@ import Contact from "@/components/Contact/Contact";
 import MainButton from "@/components/MainButton/MainButton";
 import WhyUs from "@/components/WhyUs/WhyUs";
 import JsonLd from "@/components/JsonLd/JsonLd";
+import CredentialsBar from "@/components/CredentialsBar/CredentialsBar";
 
 export const metadata = {
   title: "За нас – арх. Веселин Василев (BIM и Revit специалист)",
@@ -184,6 +185,7 @@ export default function About() {
         </div>
       </section>
       <Stats />
+      <CredentialsBar />
       <WhyUs />
       <Contact />
     </div>

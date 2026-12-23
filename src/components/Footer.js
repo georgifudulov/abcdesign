@@ -55,6 +55,9 @@ export default function Footer() {
             <li>
               <Link href="/about">За нас</Link>
             </li>
+            <li>
+              <Link href="/en">English (BIM Services)</Link>
+            </li>
           </ul>
         </div>
         <div className="topright">

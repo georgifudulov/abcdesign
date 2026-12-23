@@ -6,6 +6,8 @@ import { faCircle } from "@fortawesome/free-solid-svg-icons";
 import WhyUs from "@/components/WhyUs/WhyUs";
 import JsonLd from "@/components/JsonLd/JsonLd";
 import MainButton from "@/components/MainButton/MainButton";
+import Faq from "@/components/Faq/Faq";
+import { servicesFaq } from "@/data/faq";
 
 export const metadata = {
   title: "Услуги – Архитектурно и BIM/Revit проектиране и BIM Услуги",
@@ -113,6 +115,7 @@ export default function Services() {
         </section>
       ))}
       <WhyUs />
+      <Faq items={servicesFaq} heading="Често задавани въпроси за услугите" />
       <Contact />
     </div>
   );
