@@ -47,6 +47,12 @@ export default function ContactForm() {
         process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_ID,
       )
       .then(() => {
+        if (typeof window !== "undefined" && typeof window.gtag === "function") {
+          window.gtag("event", "generate_lead", {
+            form_name: "contact_form",
+            inquiry_type: formData.serviceType,
+          });
+        }
         setStatus({
           message: "Успешно изпращане!",
           type: "success",

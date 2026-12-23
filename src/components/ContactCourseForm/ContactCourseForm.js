@@ -54,6 +54,12 @@ export default function ContactCourseForm() {
         process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_ID,
       )
       .then(() => {
+        if (typeof window !== "undefined" && typeof window.gtag === "function") {
+          window.gtag("event", "generate_lead", {
+            form_name: "course_inquiry_form",
+            courses_count: selectedCourses.length,
+          });
+        }
         setStatus({
           message: "Успешно изпращане!",
           type: "success",

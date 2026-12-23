@@ -7,6 +7,7 @@ import { config } from "@fortawesome/fontawesome-svg-core";
 import FloatingChat from "@/components/FloatingChat/FloatingChat";
 import { Rubik } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import GoogleAnalytics from "@/components/GoogleAnalytics/GoogleAnalytics";
 
 const rubik = Rubik({
   subsets: ["latin"],
@@ -99,6 +100,7 @@ export default function RootLayout({ children }) {
     <html lang="bg">
       <body className={rubik.className}>
         <Analytics />
+        <GoogleAnalytics />
         <Header />
         <main>{children}</main>
         <FloatingChat />
