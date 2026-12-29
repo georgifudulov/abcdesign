@@ -1,4 +1,5 @@
 import styles from "./page.module.css";
+import Image from "next/image";
 import Stats from "@/components/Stats/Stats";
 import Contact from "@/components/Contact/Contact";
 import MainButton from "@/components/MainButton/MainButton";
@@ -127,6 +128,7 @@ export default function About() {
         "@id": "https://www.abcdesign.bg/about/#dimitar-dimitrov",
         name: "арх. Димитър Димитров",
         jobTitle: "Архитект, технически ръководител и BIM / ценообразуване специалист",
+        image: "https://www.abcdesign.bg/images/dimitar-dimitrov.jpg",
         worksFor: {
           "@id": "https://www.abcdesign.bg/#official",
         },
@@ -221,8 +223,15 @@ export default function About() {
       <section className={styles.teamSection} aria-label="Нашият екип">
         <h2 className={styles.teamHeading}>Нашият екип</h2>
         <div className={styles.teamCard}>
-          <div className={styles.teamAvatar} aria-hidden="true">
-            ДД
+          <div className={styles.teamPhotoWrap}>
+            <Image
+              src="/images/dimitar-dimitrov.jpg"
+              alt="арх. Димитър Димитров – архитект, технически ръководител и BIM специалист, ABC Дизайн"
+              width={220}
+              height={260}
+              sizes="(max-width: 800px) 220px, 220px"
+              className={styles.teamPhoto}
+            />
           </div>
           <div className={styles.teamBody}>
             <h3 className={styles.teamName}>арх. Димитър Димитров</h3>
@@ -231,15 +240,18 @@ export default function About() {
             </p>
             <p className={styles.teamBio}>
               Над 22 години практически опит като технически ръководител на
-              строителни обекти. Завършил „Строителство и архитектура“ (ТС
-              „Васил Левски“ – Варна), „Икономика на строителството“ (ИУ –
-              Варна) и „Архитектура“ във ВСУ „Черноризец Храбър“ (2024 г.,
-              архитект с ограничена проектантска правоспособност). Специализиран
-              в практическото приложение на BIM (Autodesk Revit) на строителния
-              обект — генериране на количествени сметки от 3D модел,
-              ценообразуване с Building Manager и работа с AutoCAD. Преподавател
-              в курсове за технически ръководители към ЦПО „Богоя“ и автор на
-              проекти с естествени материали (конопобетон).
+              строителни обекти в „МиГ-Маркет“ ЕООД, „Сити Билдинг“ ООД, ВСК,
+              „Трансстрой Инженеринг“ ЕООД, „Хоум Про“ и „Тодем“ ООД, както и
+              като чертожник (технически изпълнител) в „Агрополихим“ АД – гр.
+              Девня. Завършил „Строителство и архитектура“ (ТС „Васил Левски“ –
+              Варна), „Икономика на строителството“ (ИУ – Варна) и „Архитектура“
+              във ВСУ „Черноризец Храбър“ (2024 г., архитект с ограничена
+              проектантска правоспособност). Специализиран в практическото
+              приложение на BIM (Autodesk Revit) на строителния обект —
+              генериране на количествени сметки от 3D модел, ценообразуване с
+              Building Manager и работа с AutoCAD. Преподавател в курсове за
+              технически ръководители към ЦПО „Богоя“ и автор на проекти с
+              естествени материали (конопобетон).
             </p>
             <div className={styles.teamTags}>
               <span className={styles.teamTag}>22+ г. опит на обект</span>
