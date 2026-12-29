@@ -122,6 +122,40 @@ export default function About() {
           },
         ],
       },
+      {
+        "@type": "Person",
+        "@id": "https://www.abcdesign.bg/about/#dimitar-dimitrov",
+        name: "арх. Димитър Димитров",
+        jobTitle: "Архитект, технически ръководител и BIM / ценообразуване специалист",
+        worksFor: {
+          "@id": "https://www.abcdesign.bg/#official",
+        },
+        alumniOf: [
+          {
+            "@type": "CollegeOrUniversity",
+            name: "ВСУ „Черноризец Храбър“ – Архитектура",
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            name: "ИУ – Варна (Икономика на строителството)",
+          },
+          {
+            "@type": "EducationalOrganization",
+            name: "ТС „Васил Левски“ – Варна (Строителство и архитектура)",
+          },
+        ],
+        knowsAbout: [
+          "Autodesk Revit",
+          "AutoCAD",
+          "BIM",
+          "БИМ",
+          "Количествени сметки от 3D BIM модел",
+          "Ценообразуване в строителството",
+          "Building Manager",
+          "Техническо ръководство на строителни обекти",
+          "Строителство с естествени материали (конопобетон)",
+        ],
+      },
     ],
   };
   
@@ -182,6 +216,41 @@ export default function About() {
             showArrow={true}
             asLink={true}
           />
+        </div>
+      </section>
+      <section className={styles.teamSection} aria-label="Нашият екип">
+        <h2 className={styles.teamHeading}>Нашият екип</h2>
+        <div className={styles.teamCard}>
+          <div className={styles.teamAvatar} aria-hidden="true">
+            ДД
+          </div>
+          <div className={styles.teamBody}>
+            <h3 className={styles.teamName}>арх. Димитър Димитров</h3>
+            <p className={styles.teamRole}>
+              Архитект, технически ръководител и BIM специалист
+            </p>
+            <p className={styles.teamBio}>
+              Над 22 години практически опит като технически ръководител на
+              строителни обекти. Завършил „Строителство и архитектура“ (ТС
+              „Васил Левски“ – Варна), „Икономика на строителството“ (ИУ –
+              Варна) и „Архитектура“ във ВСУ „Черноризец Храбър“ (2024 г.,
+              архитект с ограничена проектантска правоспособност). Специализиран
+              в практическото приложение на BIM (Autodesk Revit) на строителния
+              обект — генериране на количествени сметки от 3D модел,
+              ценообразуване с Building Manager и работа с AutoCAD. Преподавател
+              в курсове за технически ръководители към ЦПО „Богоя“ и автор на
+              проекти с естествени материали (конопобетон).
+            </p>
+            <div className={styles.teamTags}>
+              <span className={styles.teamTag}>22+ г. опит на обект</span>
+              <span className={styles.teamTag}>Autodesk Revit &amp; BIM</span>
+              <span className={styles.teamTag}>Количествени сметки (3D)</span>
+              <span className={styles.teamTag}>Building Manager</span>
+              <span className={styles.teamTag}>AutoCAD</span>
+              <span className={styles.teamTag}>Преподавател (ЦПО „Богоя“)</span>
+              <span className={styles.teamTag}>Естествени материали (конопобетон)</span>
+            </div>
+          </div>
         </div>
       </section>
       <Stats />
