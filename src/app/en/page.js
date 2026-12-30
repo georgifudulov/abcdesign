@@ -1,5 +1,6 @@
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd/JsonLd";
+import BimShowcase from "@/components/BimShowcase/BimShowcase";
 import styles from "./page.module.css";
 
 export const metadata = {
@@ -127,6 +128,8 @@ export default function EnglishPage() {
           ))}
         </div>
       </section>
+
+      <BimShowcase lang="en" />
 
       <section className={styles.section}>
         <h2 className={styles.sectionHeading}>

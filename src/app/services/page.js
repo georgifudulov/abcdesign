@@ -8,6 +8,7 @@ import JsonLd from "@/components/JsonLd/JsonLd";
 import MainButton from "@/components/MainButton/MainButton";
 import Faq from "@/components/Faq/Faq";
 import { servicesFaq } from "@/data/faq";
+import BimShowcase from "@/components/BimShowcase/BimShowcase";
 
 export const metadata = {
   title: "Услуги – Архитектурно и BIM/Revit проектиране и BIM Услуги",
@@ -114,6 +115,7 @@ export default function Services() {
           </div>
         </section>
       ))}
+      <BimShowcase lang="bg" />
       <WhyUs />
       <Faq items={servicesFaq} heading="Често задавани въпроси за услугите" />
       <Contact />

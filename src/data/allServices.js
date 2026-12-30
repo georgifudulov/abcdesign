@@ -42,7 +42,7 @@ const allServices = [
     heading: "BIM Услуги",
     description:
       "Предоставяме специализирани BIM (БИМ) услуги и консултации с Autodesk Revit (Ревит) за архитектурни бюра, инвеститори и строителни компании в България и чужбина – от изграждане на детайлни 3D BIM модели и фирмени стандарти до пълна координация, проверка за колизии (Clash Detection) и автоматизация с Dynamo.",
-    image: "/images/teachings_laptop.jpg",
+    image: "/images/bim/avenue-road-point-cloud.jpg",
     items: [
       "Изготвяне на BIM модели (Revit / LOD 200–400)",
       "BIM координация и проверка за колизии (Navisworks / Bexel Manager)",
